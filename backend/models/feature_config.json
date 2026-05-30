@@ -1,0 +1,15 @@
+{
+  "feature_columns": [
+    "amount",
+    "log_amount",
+    "is_round_amount",
+    "hour_of_day",
+    "is_weekend",
+    "is_night",
+    "amount_vs_avg_ratio",
+    "is_new_category",
+    "days_since_last_txn",
+    "txn_count_last_hour",
+    "txn_count_last_day"
+  ]
+}

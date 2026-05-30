@@ -1,0 +1,14 @@
+pydantic>=2.0
+pandas
+numpy
+scikit-learn
+lightgbm
+shap
+joblib
+langchain-core
+langchain-openai
+python-dotenv
+langgraph
+fastapi
+uvicorn
+sse-starlette

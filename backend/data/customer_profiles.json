@@ -1,0 +1,5762 @@
+[
+  {
+    "customer_id": "CUST_E38891B5",
+    "avg_transaction_amount": 26.86,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "utilities",
+      "clothing"
+    ],
+    "country": "CA",
+    "account_age_days": 274
+  },
+  {
+    "customer_id": "CUST_DF7EC34F",
+    "avg_transaction_amount": 31.48,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "travel",
+      "clothing",
+      "electronics"
+    ],
+    "country": "DE",
+    "account_age_days": 709
+  },
+  {
+    "customer_id": "CUST_D19466AD",
+    "avg_transaction_amount": 10.25,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "gas_station",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 989
+  },
+  {
+    "customer_id": "CUST_2C335642",
+    "avg_transaction_amount": 63.38,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "grocery",
+      "gas_station",
+      "cryptocurrency"
+    ],
+    "country": "BR",
+    "account_age_days": 1034
+  },
+  {
+    "customer_id": "CUST_EDEB2DF1",
+    "avg_transaction_amount": 24.54,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "pharmacy",
+      "electronics",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 142
+  },
+  {
+    "customer_id": "CUST_640B320D",
+    "avg_transaction_amount": 89.47,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "pharmacy",
+      "cryptocurrency"
+    ],
+    "country": "CA",
+    "account_age_days": 1645
+  },
+  {
+    "customer_id": "CUST_37EEE515",
+    "avg_transaction_amount": 24.49,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "clothing",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 341
+  },
+  {
+    "customer_id": "CUST_66FF1A9E",
+    "avg_transaction_amount": 15.58,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "cryptocurrency",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 573
+  },
+  {
+    "customer_id": "CUST_7C5180E2",
+    "avg_transaction_amount": 8.22,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "restaurant",
+      "travel",
+      "entertainment"
+    ],
+    "country": "US",
+    "account_age_days": 1076
+  },
+  {
+    "customer_id": "CUST_23525377",
+    "avg_transaction_amount": 47.51,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "clothing",
+      "entertainment"
+    ],
+    "country": "GB",
+    "account_age_days": 1075
+  },
+  {
+    "customer_id": "CUST_782A0688",
+    "avg_transaction_amount": 32.24,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "entertainment",
+      "grocery",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 541
+  },
+  {
+    "customer_id": "CUST_0B896D9F",
+    "avg_transaction_amount": 37.13,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "gas_station",
+      "entertainment",
+      "pharmacy"
+    ],
+    "country": "US",
+    "account_age_days": 1526
+  },
+  {
+    "customer_id": "CUST_6CA14BAC",
+    "avg_transaction_amount": 46.16,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "utilities",
+      "restaurant"
+    ],
+    "country": "AU",
+    "account_age_days": 1730
+  },
+  {
+    "customer_id": "CUST_4DE45159",
+    "avg_transaction_amount": 60.9,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "electronics",
+      "gas_station",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 368
+  },
+  {
+    "customer_id": "CUST_488533B9",
+    "avg_transaction_amount": 194.12,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "travel",
+      "utilities",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1167
+  },
+  {
+    "customer_id": "CUST_D65F6BC8",
+    "avg_transaction_amount": 60.76,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "gas_station",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 1205
+  },
+  {
+    "customer_id": "CUST_CC65BE53",
+    "avg_transaction_amount": 38.35,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "grocery",
+      "restaurant"
+    ],
+    "country": "CA",
+    "account_age_days": 1509
+  },
+  {
+    "customer_id": "CUST_649307EE",
+    "avg_transaction_amount": 11.51,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "restaurant",
+      "gas_station",
+      "clothing"
+    ],
+    "country": "CA",
+    "account_age_days": 1422
+  },
+  {
+    "customer_id": "CUST_3F9E5DC3",
+    "avg_transaction_amount": 64.75,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "restaurant",
+      "gift_cards"
+    ],
+    "country": "GB",
+    "account_age_days": 44
+  },
+  {
+    "customer_id": "CUST_72819A11",
+    "avg_transaction_amount": 140.14,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "cryptocurrency",
+      "gas_station",
+      "grocery"
+    ],
+    "country": "AU",
+    "account_age_days": 1282
+  },
+  {
+    "customer_id": "CUST_15269C48",
+    "avg_transaction_amount": 14.85,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "grocery",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 1123
+  },
+  {
+    "customer_id": "CUST_70DC9B63",
+    "avg_transaction_amount": 303.65,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "travel",
+      "gift_cards",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 1005
+  },
+  {
+    "customer_id": "CUST_99F77C21",
+    "avg_transaction_amount": 63.46,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "cryptocurrency",
+      "electronics",
+      "entertainment"
+    ],
+    "country": "CN",
+    "account_age_days": 267
+  },
+  {
+    "customer_id": "CUST_B8311513",
+    "avg_transaction_amount": 121.94,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "gift_cards",
+      "travel",
+      "utilities"
+    ],
+    "country": "AU",
+    "account_age_days": 465
+  },
+  {
+    "customer_id": "CUST_F85783F3",
+    "avg_transaction_amount": 35.09,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "utilities",
+      "grocery",
+      "pharmacy"
+    ],
+    "country": "US",
+    "account_age_days": 1591
+  },
+  {
+    "customer_id": "CUST_F4333582",
+    "avg_transaction_amount": 6.06,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "gas_station",
+      "pharmacy",
+      "entertainment"
+    ],
+    "country": "JP",
+    "account_age_days": 282
+  },
+  {
+    "customer_id": "CUST_3C29B451",
+    "avg_transaction_amount": 16.57,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "travel",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 922
+  },
+  {
+    "customer_id": "CUST_D4A72EA4",
+    "avg_transaction_amount": 84.7,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "entertainment",
+      "clothing",
+      "travel"
+    ],
+    "country": "GB",
+    "account_age_days": 1431
+  },
+  {
+    "customer_id": "CUST_CE0D2CF2",
+    "avg_transaction_amount": 72.43,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "utilities",
+      "electronics",
+      "cryptocurrency"
+    ],
+    "country": "JP",
+    "account_age_days": 1256
+  },
+  {
+    "customer_id": "CUST_4BAF4CA3",
+    "avg_transaction_amount": 63.34,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "gift_cards",
+      "travel",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 910
+  },
+  {
+    "customer_id": "CUST_5AB3EDCE",
+    "avg_transaction_amount": 166.3,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "restaurant",
+      "entertainment"
+    ],
+    "country": "FR",
+    "account_age_days": 707
+  },
+  {
+    "customer_id": "CUST_990381E8",
+    "avg_transaction_amount": 112.43,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "travel",
+      "entertainment",
+      "cryptocurrency"
+    ],
+    "country": "GB",
+    "account_age_days": 1457
+  },
+  {
+    "customer_id": "CUST_3FCB7159",
+    "avg_transaction_amount": 5.01,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "utilities",
+      "entertainment",
+      "cryptocurrency"
+    ],
+    "country": "AU",
+    "account_age_days": 1327
+  },
+  {
+    "customer_id": "CUST_68059097",
+    "avg_transaction_amount": 19.07,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "gift_cards",
+      "restaurant"
+    ],
+    "country": "GB",
+    "account_age_days": 896
+  },
+  {
+    "customer_id": "CUST_408DAB2D",
+    "avg_transaction_amount": 9.17,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "gas_station",
+      "grocery",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1253
+  },
+  {
+    "customer_id": "CUST_3DE18084",
+    "avg_transaction_amount": 18.33,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "cryptocurrency",
+      "electronics",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 1050
+  },
+  {
+    "customer_id": "CUST_2906EFC1",
+    "avg_transaction_amount": 21.75,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "clothing",
+      "entertainment",
+      "utilities"
+    ],
+    "country": "DE",
+    "account_age_days": 747
+  },
+  {
+    "customer_id": "CUST_B84EB229",
+    "avg_transaction_amount": 16.45,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "entertainment",
+      "restaurant",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 1376
+  },
+  {
+    "customer_id": "CUST_B2179E0F",
+    "avg_transaction_amount": 9.85,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "utilities",
+      "gift_cards",
+      "clothing"
+    ],
+    "country": "GB",
+    "account_age_days": 937
+  },
+  {
+    "customer_id": "CUST_4B8CBED6",
+    "avg_transaction_amount": 30.21,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "cryptocurrency",
+      "entertainment"
+    ],
+    "country": "DE",
+    "account_age_days": 235
+  },
+  {
+    "customer_id": "CUST_57BD2A0B",
+    "avg_transaction_amount": 15.23,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "restaurant",
+      "electronics",
+      "pharmacy"
+    ],
+    "country": "JP",
+    "account_age_days": 1224
+  },
+  {
+    "customer_id": "CUST_16A264A4",
+    "avg_transaction_amount": 64.28,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "restaurant",
+      "entertainment",
+      "travel"
+    ],
+    "country": "GB",
+    "account_age_days": 363
+  },
+  {
+    "customer_id": "CUST_20186C4B",
+    "avg_transaction_amount": 121.03,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "clothing",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 723
+  },
+  {
+    "customer_id": "CUST_C1830377",
+    "avg_transaction_amount": 34.34,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "entertainment",
+      "gift_cards"
+    ],
+    "country": "AU",
+    "account_age_days": 280
+  },
+  {
+    "customer_id": "CUST_ABE39065",
+    "avg_transaction_amount": 30.57,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "restaurant",
+      "gas_station",
+      "pharmacy"
+    ],
+    "country": "CA",
+    "account_age_days": 685
+  },
+  {
+    "customer_id": "CUST_DA791E67",
+    "avg_transaction_amount": 16.88,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "restaurant",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 1290
+  },
+  {
+    "customer_id": "CUST_5752C620",
+    "avg_transaction_amount": 13.49,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "entertainment",
+      "utilities",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 50
+  },
+  {
+    "customer_id": "CUST_2E0015C8",
+    "avg_transaction_amount": 42.33,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "cryptocurrency",
+      "utilities"
+    ],
+    "country": "CA",
+    "account_age_days": 1548
+  },
+  {
+    "customer_id": "CUST_E3EAF3C7",
+    "avg_transaction_amount": 8.36,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "restaurant",
+      "gift_cards"
+    ],
+    "country": "CN",
+    "account_age_days": 105
+  },
+  {
+    "customer_id": "CUST_F63356B9",
+    "avg_transaction_amount": 46.09,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "electronics",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 783
+  },
+  {
+    "customer_id": "CUST_AA39BCCB",
+    "avg_transaction_amount": 103.87,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "gas_station",
+      "grocery"
+    ],
+    "country": "AU",
+    "account_age_days": 52
+  },
+  {
+    "customer_id": "CUST_55495A3D",
+    "avg_transaction_amount": 38.48,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "pharmacy",
+      "utilities",
+      "gift_cards"
+    ],
+    "country": "CA",
+    "account_age_days": 731
+  },
+  {
+    "customer_id": "CUST_7B28AF52",
+    "avg_transaction_amount": 148.61,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "gas_station",
+      "restaurant"
+    ],
+    "country": "CA",
+    "account_age_days": 1494
+  },
+  {
+    "customer_id": "CUST_9D0FFF5A",
+    "avg_transaction_amount": 120.01,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "utilities",
+      "clothing"
+    ],
+    "country": "GB",
+    "account_age_days": 1590
+  },
+  {
+    "customer_id": "CUST_3F420C09",
+    "avg_transaction_amount": 4.18,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "entertainment",
+      "restaurant"
+    ],
+    "country": "CA",
+    "account_age_days": 1118
+  },
+  {
+    "customer_id": "CUST_811FC34E",
+    "avg_transaction_amount": 37.84,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "electronics",
+      "pharmacy",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 1025
+  },
+  {
+    "customer_id": "CUST_A3C886C7",
+    "avg_transaction_amount": 9.75,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "pharmacy",
+      "gift_cards"
+    ],
+    "country": "CA",
+    "account_age_days": 459
+  },
+  {
+    "customer_id": "CUST_216627D3",
+    "avg_transaction_amount": 310.99,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "pharmacy",
+      "travel",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 981
+  },
+  {
+    "customer_id": "CUST_D2E1AA67",
+    "avg_transaction_amount": 23.27,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "utilities",
+      "clothing",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 446
+  },
+  {
+    "customer_id": "CUST_EAE02F0A",
+    "avg_transaction_amount": 14.48,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "pharmacy",
+      "utilities"
+    ],
+    "country": "FR",
+    "account_age_days": 1202
+  },
+  {
+    "customer_id": "CUST_77EB3777",
+    "avg_transaction_amount": 21.6,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "travel",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 1468
+  },
+  {
+    "customer_id": "CUST_7C53182B",
+    "avg_transaction_amount": 16.06,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "restaurant",
+      "utilities",
+      "gift_cards"
+    ],
+    "country": "DE",
+    "account_age_days": 645
+  },
+  {
+    "customer_id": "CUST_2ED50249",
+    "avg_transaction_amount": 41.45,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "clothing",
+      "electronics",
+      "grocery"
+    ],
+    "country": "FR",
+    "account_age_days": 1307
+  },
+  {
+    "customer_id": "CUST_10DDA7AC",
+    "avg_transaction_amount": 60.84,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "restaurant",
+      "travel",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1590
+  },
+  {
+    "customer_id": "CUST_9A0B44A4",
+    "avg_transaction_amount": 87.51,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "clothing",
+      "electronics"
+    ],
+    "country": "JP",
+    "account_age_days": 1568
+  },
+  {
+    "customer_id": "CUST_8FAA3A44",
+    "avg_transaction_amount": 65.81,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "cryptocurrency",
+      "gas_station",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 1508
+  },
+  {
+    "customer_id": "CUST_AACC2C9F",
+    "avg_transaction_amount": 45.53,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "travel",
+      "utilities",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 1583
+  },
+  {
+    "customer_id": "CUST_C272B954",
+    "avg_transaction_amount": 24.11,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "cryptocurrency",
+      "travel",
+      "clothing"
+    ],
+    "country": "AU",
+    "account_age_days": 1318
+  },
+  {
+    "customer_id": "CUST_1977B1FD",
+    "avg_transaction_amount": 53.1,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "grocery",
+      "restaurant"
+    ],
+    "country": "GB",
+    "account_age_days": 937
+  },
+  {
+    "customer_id": "CUST_B6D06FEA",
+    "avg_transaction_amount": 18.7,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "entertainment",
+      "gas_station",
+      "travel"
+    ],
+    "country": "DE",
+    "account_age_days": 217
+  },
+  {
+    "customer_id": "CUST_9BA0559A",
+    "avg_transaction_amount": 30.15,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "electronics",
+      "grocery",
+      "restaurant"
+    ],
+    "country": "AU",
+    "account_age_days": 89
+  },
+  {
+    "customer_id": "CUST_71517AF8",
+    "avg_transaction_amount": 43.61,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "clothing",
+      "entertainment",
+      "cryptocurrency"
+    ],
+    "country": "AU",
+    "account_age_days": 1699
+  },
+  {
+    "customer_id": "CUST_12926554",
+    "avg_transaction_amount": 43.0,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "grocery",
+      "gift_cards",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 684
+  },
+  {
+    "customer_id": "CUST_0DD0512A",
+    "avg_transaction_amount": 204.61,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "restaurant",
+      "electronics",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 1409
+  },
+  {
+    "customer_id": "CUST_F626C9C1",
+    "avg_transaction_amount": 13.47,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "pharmacy",
+      "clothing",
+      "gift_cards"
+    ],
+    "country": "FR",
+    "account_age_days": 661
+  },
+  {
+    "customer_id": "CUST_957A6028",
+    "avg_transaction_amount": 62.18,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "gas_station",
+      "travel"
+    ],
+    "country": "JP",
+    "account_age_days": 1406
+  },
+  {
+    "customer_id": "CUST_21DB6141",
+    "avg_transaction_amount": 90.78,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "restaurant",
+      "cryptocurrency"
+    ],
+    "country": "GB",
+    "account_age_days": 937
+  },
+  {
+    "customer_id": "CUST_231D1E8D",
+    "avg_transaction_amount": 28.3,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "utilities",
+      "entertainment",
+      "pharmacy"
+    ],
+    "country": "US",
+    "account_age_days": 1101
+  },
+  {
+    "customer_id": "CUST_2039414E",
+    "avg_transaction_amount": 19.32,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "cryptocurrency",
+      "grocery",
+      "entertainment"
+    ],
+    "country": "NG",
+    "account_age_days": 1566
+  },
+  {
+    "customer_id": "CUST_7B99B791",
+    "avg_transaction_amount": 6.43,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "travel",
+      "clothing"
+    ],
+    "country": "CN",
+    "account_age_days": 484
+  },
+  {
+    "customer_id": "CUST_745AEC53",
+    "avg_transaction_amount": 14.49,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "entertainment",
+      "pharmacy",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 1724
+  },
+  {
+    "customer_id": "CUST_9398CDC7",
+    "avg_transaction_amount": 64.57,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "entertainment",
+      "electronics",
+      "pharmacy"
+    ],
+    "country": "NG",
+    "account_age_days": 100
+  },
+  {
+    "customer_id": "CUST_A5CC2C01",
+    "avg_transaction_amount": 143.33,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "gift_cards",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 246
+  },
+  {
+    "customer_id": "CUST_225A9235",
+    "avg_transaction_amount": 50.05,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "travel",
+      "grocery"
+    ],
+    "country": "AU",
+    "account_age_days": 848
+  },
+  {
+    "customer_id": "CUST_8892BD3F",
+    "avg_transaction_amount": 66.12,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "pharmacy",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 1098
+  },
+  {
+    "customer_id": "CUST_18BF7D50",
+    "avg_transaction_amount": 43.96,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "travel",
+      "pharmacy"
+    ],
+    "country": "FR",
+    "account_age_days": 401
+  },
+  {
+    "customer_id": "CUST_1FD0D007",
+    "avg_transaction_amount": 50.37,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "gift_cards",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 1414
+  },
+  {
+    "customer_id": "CUST_2B4E822F",
+    "avg_transaction_amount": 21.55,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "utilities",
+      "entertainment",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 920
+  },
+  {
+    "customer_id": "CUST_D73E4210",
+    "avg_transaction_amount": 224.04,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "clothing",
+      "gift_cards",
+      "utilities"
+    ],
+    "country": "CA",
+    "account_age_days": 796
+  },
+  {
+    "customer_id": "CUST_C828C97E",
+    "avg_transaction_amount": 40.32,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "cryptocurrency",
+      "utilities"
+    ],
+    "country": "GB",
+    "account_age_days": 560
+  },
+  {
+    "customer_id": "CUST_74257CB3",
+    "avg_transaction_amount": 39.72,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "clothing",
+      "electronics",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 1700
+  },
+  {
+    "customer_id": "CUST_F2940333",
+    "avg_transaction_amount": 30.17,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "restaurant",
+      "entertainment",
+      "clothing"
+    ],
+    "country": "FR",
+    "account_age_days": 795
+  },
+  {
+    "customer_id": "CUST_142EEEF3",
+    "avg_transaction_amount": 17.75,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "utilities",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 597
+  },
+  {
+    "customer_id": "CUST_9694F75E",
+    "avg_transaction_amount": 5.33,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "gas_station",
+      "cryptocurrency",
+      "gift_cards"
+    ],
+    "country": "CN",
+    "account_age_days": 1005
+  },
+  {
+    "customer_id": "CUST_94B676EF",
+    "avg_transaction_amount": 21.85,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "entertainment",
+      "cryptocurrency",
+      "clothing"
+    ],
+    "country": "AU",
+    "account_age_days": 761
+  },
+  {
+    "customer_id": "CUST_B5F942CD",
+    "avg_transaction_amount": 26.18,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "pharmacy",
+      "travel",
+      "utilities"
+    ],
+    "country": "CN",
+    "account_age_days": 1559
+  },
+  {
+    "customer_id": "CUST_5DAC8A93",
+    "avg_transaction_amount": 39.0,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "clothing",
+      "gift_cards",
+      "cryptocurrency"
+    ],
+    "country": "FR",
+    "account_age_days": 1261
+  },
+  {
+    "customer_id": "CUST_7A5D6C86",
+    "avg_transaction_amount": 84.8,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "grocery",
+      "cryptocurrency",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1687
+  },
+  {
+    "customer_id": "CUST_4E6C3415",
+    "avg_transaction_amount": 7.81,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "restaurant",
+      "gas_station"
+    ],
+    "country": "JP",
+    "account_age_days": 643
+  },
+  {
+    "customer_id": "CUST_1DA34F41",
+    "avg_transaction_amount": 63.6,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "pharmacy",
+      "electronics",
+      "grocery"
+    ],
+    "country": "GB",
+    "account_age_days": 278
+  },
+  {
+    "customer_id": "CUST_C3DAE5AB",
+    "avg_transaction_amount": 34.14,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "clothing",
+      "gift_cards",
+      "restaurant"
+    ],
+    "country": "DE",
+    "account_age_days": 1570
+  },
+  {
+    "customer_id": "CUST_5DC82213",
+    "avg_transaction_amount": 23.44,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "pharmacy",
+      "electronics"
+    ],
+    "country": "CA",
+    "account_age_days": 1273
+  },
+  {
+    "customer_id": "CUST_BA85BC24",
+    "avg_transaction_amount": 43.76,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "entertainment",
+      "electronics"
+    ],
+    "country": "CA",
+    "account_age_days": 307
+  },
+  {
+    "customer_id": "CUST_B3E73F0D",
+    "avg_transaction_amount": 69.99,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "restaurant",
+      "gift_cards",
+      "cryptocurrency"
+    ],
+    "country": "DE",
+    "account_age_days": 116
+  },
+  {
+    "customer_id": "CUST_C02AB644",
+    "avg_transaction_amount": 19.97,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "grocery",
+      "gift_cards",
+      "electronics"
+    ],
+    "country": "AU",
+    "account_age_days": 556
+  },
+  {
+    "customer_id": "CUST_B65C7638",
+    "avg_transaction_amount": 29.77,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "cryptocurrency",
+      "pharmacy",
+      "entertainment"
+    ],
+    "country": "GB",
+    "account_age_days": 139
+  },
+  {
+    "customer_id": "CUST_93E4BE8D",
+    "avg_transaction_amount": 9.71,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "pharmacy",
+      "cryptocurrency",
+      "entertainment"
+    ],
+    "country": "CA",
+    "account_age_days": 438
+  },
+  {
+    "customer_id": "CUST_CBC95982",
+    "avg_transaction_amount": 94.34,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "entertainment",
+      "grocery"
+    ],
+    "country": "AU",
+    "account_age_days": 247
+  },
+  {
+    "customer_id": "CUST_433F075D",
+    "avg_transaction_amount": 32.89,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "electronics",
+      "cryptocurrency",
+      "gift_cards"
+    ],
+    "country": "AU",
+    "account_age_days": 978
+  },
+  {
+    "customer_id": "CUST_E7851CE4",
+    "avg_transaction_amount": 9.65,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "entertainment",
+      "clothing"
+    ],
+    "country": "BR",
+    "account_age_days": 882
+  },
+  {
+    "customer_id": "CUST_8B20D5F6",
+    "avg_transaction_amount": 55.55,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "entertainment",
+      "restaurant"
+    ],
+    "country": "NG",
+    "account_age_days": 876
+  },
+  {
+    "customer_id": "CUST_4EFF7207",
+    "avg_transaction_amount": 41.42,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "cryptocurrency",
+      "pharmacy"
+    ],
+    "country": "DE",
+    "account_age_days": 1148
+  },
+  {
+    "customer_id": "CUST_1B94F80E",
+    "avg_transaction_amount": 97.36,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "utilities",
+      "gift_cards"
+    ],
+    "country": "GB",
+    "account_age_days": 144
+  },
+  {
+    "customer_id": "CUST_4528DCCF",
+    "avg_transaction_amount": 13.83,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "entertainment",
+      "gas_station",
+      "utilities"
+    ],
+    "country": "FR",
+    "account_age_days": 1665
+  },
+  {
+    "customer_id": "CUST_0B3FAC16",
+    "avg_transaction_amount": 62.17,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "clothing",
+      "gift_cards",
+      "electronics"
+    ],
+    "country": "NG",
+    "account_age_days": 998
+  },
+  {
+    "customer_id": "CUST_FBE52B55",
+    "avg_transaction_amount": 4.19,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "restaurant",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 771
+  },
+  {
+    "customer_id": "CUST_B974101F",
+    "avg_transaction_amount": 53.1,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "gift_cards",
+      "utilities"
+    ],
+    "country": "GB",
+    "account_age_days": 271
+  },
+  {
+    "customer_id": "CUST_668C933C",
+    "avg_transaction_amount": 131.96,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "cryptocurrency",
+      "clothing"
+    ],
+    "country": "DE",
+    "account_age_days": 229
+  },
+  {
+    "customer_id": "CUST_266EF142",
+    "avg_transaction_amount": 9.5,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "cryptocurrency",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 562
+  },
+  {
+    "customer_id": "CUST_90C6A7EC",
+    "avg_transaction_amount": 42.79,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "grocery",
+      "pharmacy",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 1127
+  },
+  {
+    "customer_id": "CUST_D0ADB290",
+    "avg_transaction_amount": 101.92,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "utilities",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 698
+  },
+  {
+    "customer_id": "CUST_C2D1F317",
+    "avg_transaction_amount": 63.3,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "grocery",
+      "electronics"
+    ],
+    "country": "JP",
+    "account_age_days": 1271
+  },
+  {
+    "customer_id": "CUST_14F8ED62",
+    "avg_transaction_amount": 45.28,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "restaurant",
+      "grocery"
+    ],
+    "country": "GB",
+    "account_age_days": 1336
+  },
+  {
+    "customer_id": "CUST_F24EB4FD",
+    "avg_transaction_amount": 21.95,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "restaurant",
+      "travel"
+    ],
+    "country": "GB",
+    "account_age_days": 1221
+  },
+  {
+    "customer_id": "CUST_2BA116A9",
+    "avg_transaction_amount": 9.15,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "restaurant",
+      "pharmacy",
+      "travel"
+    ],
+    "country": "GB",
+    "account_age_days": 33
+  },
+  {
+    "customer_id": "CUST_F9027F0A",
+    "avg_transaction_amount": 130.43,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "entertainment",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1654
+  },
+  {
+    "customer_id": "CUST_4BCD6BB7",
+    "avg_transaction_amount": 9.04,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "gift_cards",
+      "utilities",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 599
+  },
+  {
+    "customer_id": "CUST_57B2BF4E",
+    "avg_transaction_amount": 11.22,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "clothing",
+      "travel"
+    ],
+    "country": "DE",
+    "account_age_days": 561
+  },
+  {
+    "customer_id": "CUST_5C86E2FC",
+    "avg_transaction_amount": 46.1,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "gas_station",
+      "entertainment"
+    ],
+    "country": "FR",
+    "account_age_days": 1647
+  },
+  {
+    "customer_id": "CUST_839D12C7",
+    "avg_transaction_amount": 181.23,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "cryptocurrency",
+      "utilities",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 999
+  },
+  {
+    "customer_id": "CUST_1AB711E6",
+    "avg_transaction_amount": 11.56,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "pharmacy",
+      "restaurant",
+      "gas_station"
+    ],
+    "country": "JP",
+    "account_age_days": 668
+  },
+  {
+    "customer_id": "CUST_84987416",
+    "avg_transaction_amount": 26.46,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "cryptocurrency",
+      "pharmacy"
+    ],
+    "country": "CN",
+    "account_age_days": 223
+  },
+  {
+    "customer_id": "CUST_111729B7",
+    "avg_transaction_amount": 19.08,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "clothing",
+      "entertainment",
+      "grocery"
+    ],
+    "country": "GB",
+    "account_age_days": 87
+  },
+  {
+    "customer_id": "CUST_F0502CC4",
+    "avg_transaction_amount": 146.37,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "cryptocurrency",
+      "grocery",
+      "travel"
+    ],
+    "country": "DE",
+    "account_age_days": 1627
+  },
+  {
+    "customer_id": "CUST_1EFADBF3",
+    "avg_transaction_amount": 25.76,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "pharmacy",
+      "cryptocurrency",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 1715
+  },
+  {
+    "customer_id": "CUST_19FD89DE",
+    "avg_transaction_amount": 11.11,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "clothing",
+      "utilities"
+    ],
+    "country": "GB",
+    "account_age_days": 1053
+  },
+  {
+    "customer_id": "CUST_D078CB1E",
+    "avg_transaction_amount": 53.18,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "travel",
+      "clothing"
+    ],
+    "country": "GB",
+    "account_age_days": 1126
+  },
+  {
+    "customer_id": "CUST_2D613C14",
+    "avg_transaction_amount": 12.45,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "pharmacy",
+      "electronics"
+    ],
+    "country": "GB",
+    "account_age_days": 377
+  },
+  {
+    "customer_id": "CUST_48F75455",
+    "avg_transaction_amount": 124.28,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "travel",
+      "pharmacy",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 291
+  },
+  {
+    "customer_id": "CUST_15655C87",
+    "avg_transaction_amount": 17.7,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "travel",
+      "entertainment"
+    ],
+    "country": "CA",
+    "account_age_days": 430
+  },
+  {
+    "customer_id": "CUST_B9143A90",
+    "avg_transaction_amount": 19.45,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "entertainment",
+      "travel"
+    ],
+    "country": "GB",
+    "account_age_days": 221
+  },
+  {
+    "customer_id": "CUST_A21FC590",
+    "avg_transaction_amount": 65.71,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "gas_station",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 333
+  },
+  {
+    "customer_id": "CUST_95A260E7",
+    "avg_transaction_amount": 26.32,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "clothing",
+      "travel",
+      "pharmacy"
+    ],
+    "country": "NG",
+    "account_age_days": 1776
+  },
+  {
+    "customer_id": "CUST_9A2739BD",
+    "avg_transaction_amount": 22.79,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "electronics",
+      "entertainment",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 992
+  },
+  {
+    "customer_id": "CUST_F58BF17D",
+    "avg_transaction_amount": 28.76,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "gas_station",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 197
+  },
+  {
+    "customer_id": "CUST_C3F2B3AB",
+    "avg_transaction_amount": 26.44,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "travel",
+      "gift_cards",
+      "grocery"
+    ],
+    "country": "AU",
+    "account_age_days": 1149
+  },
+  {
+    "customer_id": "CUST_9E18D01C",
+    "avg_transaction_amount": 12.64,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "restaurant",
+      "gas_station",
+      "travel"
+    ],
+    "country": "JP",
+    "account_age_days": 536
+  },
+  {
+    "customer_id": "CUST_5A1E6965",
+    "avg_transaction_amount": 17.39,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "pharmacy",
+      "gift_cards",
+      "restaurant"
+    ],
+    "country": "AU",
+    "account_age_days": 1650
+  },
+  {
+    "customer_id": "CUST_2CE93434",
+    "avg_transaction_amount": 79.16,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "restaurant",
+      "electronics",
+      "utilities"
+    ],
+    "country": "CA",
+    "account_age_days": 53
+  },
+  {
+    "customer_id": "CUST_35A0AFFA",
+    "avg_transaction_amount": 14.0,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "utilities",
+      "restaurant",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 802
+  },
+  {
+    "customer_id": "CUST_CB4116F6",
+    "avg_transaction_amount": 120.01,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "electronics",
+      "travel",
+      "entertainment"
+    ],
+    "country": "US",
+    "account_age_days": 502
+  },
+  {
+    "customer_id": "CUST_BE8BCB41",
+    "avg_transaction_amount": 161.26,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "travel",
+      "entertainment"
+    ],
+    "country": "US",
+    "account_age_days": 882
+  },
+  {
+    "customer_id": "CUST_0DC1B733",
+    "avg_transaction_amount": 15.03,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "clothing",
+      "pharmacy",
+      "travel"
+    ],
+    "country": "AU",
+    "account_age_days": 931
+  },
+  {
+    "customer_id": "CUST_40CD5574",
+    "avg_transaction_amount": 144.59,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "restaurant",
+      "cryptocurrency"
+    ],
+    "country": "BR",
+    "account_age_days": 1164
+  },
+  {
+    "customer_id": "CUST_DF2EA9F1",
+    "avg_transaction_amount": 36.59,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "entertainment",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1285
+  },
+  {
+    "customer_id": "CUST_33EED80E",
+    "avg_transaction_amount": 9.92,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "gift_cards",
+      "travel"
+    ],
+    "country": "FR",
+    "account_age_days": 71
+  },
+  {
+    "customer_id": "CUST_635DDED6",
+    "avg_transaction_amount": 16.07,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "grocery",
+      "pharmacy",
+      "gift_cards"
+    ],
+    "country": "CA",
+    "account_age_days": 400
+  },
+  {
+    "customer_id": "CUST_D9476311",
+    "avg_transaction_amount": 4.92,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "clothing",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 153
+  },
+  {
+    "customer_id": "CUST_66AA1741",
+    "avg_transaction_amount": 89.04,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "restaurant",
+      "grocery",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 480
+  },
+  {
+    "customer_id": "CUST_41C62AAE",
+    "avg_transaction_amount": 14.99,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "restaurant",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 1081
+  },
+  {
+    "customer_id": "CUST_7751453E",
+    "avg_transaction_amount": 75.32,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "electronics",
+      "utilities",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 1648
+  },
+  {
+    "customer_id": "CUST_4F5F2509",
+    "avg_transaction_amount": 24.74,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "entertainment",
+      "travel",
+      "pharmacy"
+    ],
+    "country": "US",
+    "account_age_days": 566
+  },
+  {
+    "customer_id": "CUST_53C3C3BC",
+    "avg_transaction_amount": 58.5,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "gift_cards",
+      "cryptocurrency"
+    ],
+    "country": "AU",
+    "account_age_days": 1087
+  },
+  {
+    "customer_id": "CUST_C0BA17AE",
+    "avg_transaction_amount": 15.34,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "gift_cards",
+      "travel"
+    ],
+    "country": "AU",
+    "account_age_days": 1433
+  },
+  {
+    "customer_id": "CUST_02FF6E9F",
+    "avg_transaction_amount": 44.31,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "travel",
+      "entertainment"
+    ],
+    "country": "CA",
+    "account_age_days": 1371
+  },
+  {
+    "customer_id": "CUST_042B2C6B",
+    "avg_transaction_amount": 38.67,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "gift_cards",
+      "gas_station",
+      "electronics"
+    ],
+    "country": "NG",
+    "account_age_days": 188
+  },
+  {
+    "customer_id": "CUST_A2B49FC9",
+    "avg_transaction_amount": 3.2,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "entertainment",
+      "gift_cards",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 1120
+  },
+  {
+    "customer_id": "CUST_55FF0DF7",
+    "avg_transaction_amount": 21.15,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "travel",
+      "gift_cards",
+      "grocery"
+    ],
+    "country": "DE",
+    "account_age_days": 1656
+  },
+  {
+    "customer_id": "CUST_26257547",
+    "avg_transaction_amount": 62.61,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "travel",
+      "restaurant",
+      "pharmacy"
+    ],
+    "country": "CN",
+    "account_age_days": 917
+  },
+  {
+    "customer_id": "CUST_A296E135",
+    "avg_transaction_amount": 9.97,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "grocery",
+      "pharmacy"
+    ],
+    "country": "FR",
+    "account_age_days": 923
+  },
+  {
+    "customer_id": "CUST_96A6C47C",
+    "avg_transaction_amount": 30.25,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "entertainment",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 1025
+  },
+  {
+    "customer_id": "CUST_C61D35FA",
+    "avg_transaction_amount": 13.39,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "pharmacy",
+      "clothing"
+    ],
+    "country": "AU",
+    "account_age_days": 381
+  },
+  {
+    "customer_id": "CUST_251B8B4C",
+    "avg_transaction_amount": 88.43,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "entertainment",
+      "utilities"
+    ],
+    "country": "AU",
+    "account_age_days": 1545
+  },
+  {
+    "customer_id": "CUST_C18BBD4F",
+    "avg_transaction_amount": 26.18,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "pharmacy",
+      "restaurant"
+    ],
+    "country": "BR",
+    "account_age_days": 153
+  },
+  {
+    "customer_id": "CUST_60542ABB",
+    "avg_transaction_amount": 301.44,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "gas_station",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 199
+  },
+  {
+    "customer_id": "CUST_26643F81",
+    "avg_transaction_amount": 56.97,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "travel",
+      "electronics"
+    ],
+    "country": "AU",
+    "account_age_days": 934
+  },
+  {
+    "customer_id": "CUST_B906A7ED",
+    "avg_transaction_amount": 80.57,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "gift_cards",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 1443
+  },
+  {
+    "customer_id": "CUST_41FD9472",
+    "avg_transaction_amount": 17.96,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "gas_station",
+      "travel",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1708
+  },
+  {
+    "customer_id": "CUST_DD66E0AF",
+    "avg_transaction_amount": 100.6,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "restaurant",
+      "entertainment",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 1603
+  },
+  {
+    "customer_id": "CUST_F27D6BAE",
+    "avg_transaction_amount": 26.12,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "utilities",
+      "electronics"
+    ],
+    "country": "CN",
+    "account_age_days": 1362
+  },
+  {
+    "customer_id": "CUST_8E08AEC6",
+    "avg_transaction_amount": 46.42,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "restaurant",
+      "electronics",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 1195
+  },
+  {
+    "customer_id": "CUST_AD67BC98",
+    "avg_transaction_amount": 27.22,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "travel",
+      "restaurant",
+      "clothing"
+    ],
+    "country": "CA",
+    "account_age_days": 379
+  },
+  {
+    "customer_id": "CUST_4D6EBB5F",
+    "avg_transaction_amount": 47.17,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "entertainment",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 1648
+  },
+  {
+    "customer_id": "CUST_E4741F93",
+    "avg_transaction_amount": 23.08,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "grocery",
+      "restaurant",
+      "gas_station"
+    ],
+    "country": "AU",
+    "account_age_days": 730
+  },
+  {
+    "customer_id": "CUST_D502B52A",
+    "avg_transaction_amount": 11.34,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "gas_station",
+      "cryptocurrency"
+    ],
+    "country": "CA",
+    "account_age_days": 1331
+  },
+  {
+    "customer_id": "CUST_5FFE759D",
+    "avg_transaction_amount": 13.86,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "grocery",
+      "gas_station",
+      "cryptocurrency"
+    ],
+    "country": "NG",
+    "account_age_days": 996
+  },
+  {
+    "customer_id": "CUST_F2F0DAE3",
+    "avg_transaction_amount": 102.9,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "grocery",
+      "restaurant",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 941
+  },
+  {
+    "customer_id": "CUST_00E29C54",
+    "avg_transaction_amount": 13.17,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "pharmacy",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 630
+  },
+  {
+    "customer_id": "CUST_77A32329",
+    "avg_transaction_amount": 47.58,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "cryptocurrency",
+      "gas_station"
+    ],
+    "country": "AU",
+    "account_age_days": 1700
+  },
+  {
+    "customer_id": "CUST_CB90C6A1",
+    "avg_transaction_amount": 19.17,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "gas_station",
+      "pharmacy",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 652
+  },
+  {
+    "customer_id": "CUST_FED2C765",
+    "avg_transaction_amount": 42.95,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "utilities",
+      "restaurant",
+      "grocery"
+    ],
+    "country": "CA",
+    "account_age_days": 829
+  },
+  {
+    "customer_id": "CUST_9A5A6138",
+    "avg_transaction_amount": 8.14,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "pharmacy",
+      "utilities",
+      "gift_cards"
+    ],
+    "country": "GB",
+    "account_age_days": 349
+  },
+  {
+    "customer_id": "CUST_A3AB4F58",
+    "avg_transaction_amount": 6.63,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "electronics",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 943
+  },
+  {
+    "customer_id": "CUST_DC126A8B",
+    "avg_transaction_amount": 51.67,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "travel",
+      "gas_station"
+    ],
+    "country": "CN",
+    "account_age_days": 147
+  },
+  {
+    "customer_id": "CUST_095DD200",
+    "avg_transaction_amount": 19.6,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "travel",
+      "clothing"
+    ],
+    "country": "AU",
+    "account_age_days": 359
+  },
+  {
+    "customer_id": "CUST_A4FDFEB6",
+    "avg_transaction_amount": 47.15,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "cryptocurrency",
+      "gift_cards",
+      "travel"
+    ],
+    "country": "CA",
+    "account_age_days": 144
+  },
+  {
+    "customer_id": "CUST_BE623352",
+    "avg_transaction_amount": 22.12,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "electronics",
+      "gas_station"
+    ],
+    "country": "BR",
+    "account_age_days": 944
+  },
+  {
+    "customer_id": "CUST_6A617673",
+    "avg_transaction_amount": 21.6,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "clothing",
+      "restaurant",
+      "entertainment"
+    ],
+    "country": "US",
+    "account_age_days": 460
+  },
+  {
+    "customer_id": "CUST_9AEE19AF",
+    "avg_transaction_amount": 130.38,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "cryptocurrency",
+      "electronics",
+      "travel"
+    ],
+    "country": "JP",
+    "account_age_days": 466
+  },
+  {
+    "customer_id": "CUST_64B0BB2B",
+    "avg_transaction_amount": 50.44,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "clothing",
+      "travel"
+    ],
+    "country": "GB",
+    "account_age_days": 1787
+  },
+  {
+    "customer_id": "CUST_5EAC14DF",
+    "avg_transaction_amount": 590.98,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "pharmacy",
+      "travel",
+      "gas_station"
+    ],
+    "country": "DE",
+    "account_age_days": 1528
+  },
+  {
+    "customer_id": "CUST_C4A1C4E1",
+    "avg_transaction_amount": 28.58,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "pharmacy",
+      "gas_station"
+    ],
+    "country": "FR",
+    "account_age_days": 1254
+  },
+  {
+    "customer_id": "CUST_431E8FBD",
+    "avg_transaction_amount": 29.43,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "pharmacy",
+      "restaurant",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 1270
+  },
+  {
+    "customer_id": "CUST_11E9CE02",
+    "avg_transaction_amount": 27.18,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "grocery",
+      "travel",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 735
+  },
+  {
+    "customer_id": "CUST_D9E857EB",
+    "avg_transaction_amount": 25.31,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "restaurant",
+      "pharmacy"
+    ],
+    "country": "DE",
+    "account_age_days": 379
+  },
+  {
+    "customer_id": "CUST_49D89F89",
+    "avg_transaction_amount": 39.78,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "grocery",
+      "gas_station"
+    ],
+    "country": "CA",
+    "account_age_days": 1425
+  },
+  {
+    "customer_id": "CUST_7E68E746",
+    "avg_transaction_amount": 18.94,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "gift_cards",
+      "grocery"
+    ],
+    "country": "CA",
+    "account_age_days": 415
+  },
+  {
+    "customer_id": "CUST_BB7CF538",
+    "avg_transaction_amount": 2.83,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "utilities",
+      "pharmacy"
+    ],
+    "country": "US",
+    "account_age_days": 788
+  },
+  {
+    "customer_id": "CUST_40426172",
+    "avg_transaction_amount": 10.46,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "pharmacy",
+      "entertainment",
+      "restaurant"
+    ],
+    "country": "GB",
+    "account_age_days": 982
+  },
+  {
+    "customer_id": "CUST_44B5803B",
+    "avg_transaction_amount": 62.26,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "gas_station",
+      "entertainment"
+    ],
+    "country": "US",
+    "account_age_days": 1761
+  },
+  {
+    "customer_id": "CUST_F6D7C16D",
+    "avg_transaction_amount": 17.37,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "clothing",
+      "entertainment"
+    ],
+    "country": "CA",
+    "account_age_days": 1376
+  },
+  {
+    "customer_id": "CUST_515F74EA",
+    "avg_transaction_amount": 12.2,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "restaurant",
+      "pharmacy"
+    ],
+    "country": "BR",
+    "account_age_days": 452
+  },
+  {
+    "customer_id": "CUST_1BACF8CC",
+    "avg_transaction_amount": 57.02,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "gas_station",
+      "travel",
+      "gift_cards"
+    ],
+    "country": "CA",
+    "account_age_days": 1210
+  },
+  {
+    "customer_id": "CUST_A161E55D",
+    "avg_transaction_amount": 21.25,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "restaurant",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 106
+  },
+  {
+    "customer_id": "CUST_3A141A93",
+    "avg_transaction_amount": 322.51,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "pharmacy",
+      "cryptocurrency",
+      "restaurant"
+    ],
+    "country": "BR",
+    "account_age_days": 1534
+  },
+  {
+    "customer_id": "CUST_7D1E44BE",
+    "avg_transaction_amount": 6.62,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "restaurant",
+      "clothing"
+    ],
+    "country": "CA",
+    "account_age_days": 765
+  },
+  {
+    "customer_id": "CUST_1ED74CD8",
+    "avg_transaction_amount": 17.04,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "pharmacy",
+      "restaurant",
+      "grocery"
+    ],
+    "country": "CA",
+    "account_age_days": 1198
+  },
+  {
+    "customer_id": "CUST_F46458E8",
+    "avg_transaction_amount": 14.56,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "cryptocurrency",
+      "entertainment",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 1689
+  },
+  {
+    "customer_id": "CUST_0F523AAF",
+    "avg_transaction_amount": 62.61,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "pharmacy",
+      "travel",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 1217
+  },
+  {
+    "customer_id": "CUST_56BCC274",
+    "avg_transaction_amount": 105.9,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "gift_cards",
+      "travel",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 380
+  },
+  {
+    "customer_id": "CUST_8F68D20F",
+    "avg_transaction_amount": 9.23,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "gift_cards",
+      "entertainment",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 68
+  },
+  {
+    "customer_id": "CUST_A6881E7F",
+    "avg_transaction_amount": 128.07,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "restaurant",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 1559
+  },
+  {
+    "customer_id": "CUST_AD4A5CD1",
+    "avg_transaction_amount": 9.95,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "utilities",
+      "electronics"
+    ],
+    "country": "AU",
+    "account_age_days": 1084
+  },
+  {
+    "customer_id": "CUST_30425B76",
+    "avg_transaction_amount": 10.01,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "cryptocurrency",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 430
+  },
+  {
+    "customer_id": "CUST_1CB3DB11",
+    "avg_transaction_amount": 16.08,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "grocery",
+      "travel"
+    ],
+    "country": "FR",
+    "account_age_days": 666
+  },
+  {
+    "customer_id": "CUST_FA5AE6FC",
+    "avg_transaction_amount": 18.3,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "electronics",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 1637
+  },
+  {
+    "customer_id": "CUST_48B773FB",
+    "avg_transaction_amount": 42.75,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "pharmacy",
+      "cryptocurrency",
+      "grocery"
+    ],
+    "country": "CA",
+    "account_age_days": 197
+  },
+  {
+    "customer_id": "CUST_8A63F4F4",
+    "avg_transaction_amount": 65.71,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "pharmacy",
+      "electronics"
+    ],
+    "country": "AU",
+    "account_age_days": 137
+  },
+  {
+    "customer_id": "CUST_26F586FF",
+    "avg_transaction_amount": 9.06,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "cryptocurrency",
+      "gift_cards"
+    ],
+    "country": "CA",
+    "account_age_days": 217
+  },
+  {
+    "customer_id": "CUST_5E766270",
+    "avg_transaction_amount": 21.56,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "utilities",
+      "electronics",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 754
+  },
+  {
+    "customer_id": "CUST_EA843E3A",
+    "avg_transaction_amount": 103.1,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "electronics",
+      "gift_cards",
+      "clothing"
+    ],
+    "country": "CA",
+    "account_age_days": 741
+  },
+  {
+    "customer_id": "CUST_F67C03E2",
+    "avg_transaction_amount": 17.8,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "electronics",
+      "entertainment",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 1238
+  },
+  {
+    "customer_id": "CUST_0DE189BF",
+    "avg_transaction_amount": 14.52,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "pharmacy",
+      "restaurant"
+    ],
+    "country": "NG",
+    "account_age_days": 136
+  },
+  {
+    "customer_id": "CUST_187890F7",
+    "avg_transaction_amount": 27.99,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "electronics",
+      "cryptocurrency",
+      "grocery"
+    ],
+    "country": "FR",
+    "account_age_days": 1195
+  },
+  {
+    "customer_id": "CUST_63181E86",
+    "avg_transaction_amount": 55.19,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "gift_cards",
+      "utilities",
+      "restaurant"
+    ],
+    "country": "JP",
+    "account_age_days": 93
+  },
+  {
+    "customer_id": "CUST_D2AFC11B",
+    "avg_transaction_amount": 27.15,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "clothing",
+      "cryptocurrency",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 805
+  },
+  {
+    "customer_id": "CUST_C796CB50",
+    "avg_transaction_amount": 80.12,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "clothing",
+      "entertainment"
+    ],
+    "country": "AU",
+    "account_age_days": 1315
+  },
+  {
+    "customer_id": "CUST_A4FB23C0",
+    "avg_transaction_amount": 78.62,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "gas_station",
+      "electronics"
+    ],
+    "country": "CA",
+    "account_age_days": 1393
+  },
+  {
+    "customer_id": "CUST_A23EC130",
+    "avg_transaction_amount": 41.41,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "clothing",
+      "travel"
+    ],
+    "country": "GB",
+    "account_age_days": 88
+  },
+  {
+    "customer_id": "CUST_2577BD28",
+    "avg_transaction_amount": 61.79,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "pharmacy",
+      "cryptocurrency"
+    ],
+    "country": "AU",
+    "account_age_days": 874
+  },
+  {
+    "customer_id": "CUST_9AE5655C",
+    "avg_transaction_amount": 53.79,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "cryptocurrency",
+      "clothing",
+      "restaurant"
+    ],
+    "country": "GB",
+    "account_age_days": 153
+  },
+  {
+    "customer_id": "CUST_A184A848",
+    "avg_transaction_amount": 29.79,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "entertainment",
+      "gas_station",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 1211
+  },
+  {
+    "customer_id": "CUST_405B55AF",
+    "avg_transaction_amount": 10.3,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "travel",
+      "utilities",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 1158
+  },
+  {
+    "customer_id": "CUST_7E22C911",
+    "avg_transaction_amount": 9.28,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "travel",
+      "restaurant"
+    ],
+    "country": "CA",
+    "account_age_days": 125
+  },
+  {
+    "customer_id": "CUST_0F42AD12",
+    "avg_transaction_amount": 5.15,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "gas_station",
+      "electronics"
+    ],
+    "country": "AU",
+    "account_age_days": 1235
+  },
+  {
+    "customer_id": "CUST_2D4444D4",
+    "avg_transaction_amount": 35.15,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "restaurant",
+      "clothing",
+      "gift_cards"
+    ],
+    "country": "JP",
+    "account_age_days": 1578
+  },
+  {
+    "customer_id": "CUST_B833602B",
+    "avg_transaction_amount": 44.55,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "entertainment",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 168
+  },
+  {
+    "customer_id": "CUST_B10D8AA0",
+    "avg_transaction_amount": 5.91,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "gas_station",
+      "clothing",
+      "gift_cards"
+    ],
+    "country": "GB",
+    "account_age_days": 648
+  },
+  {
+    "customer_id": "CUST_34313489",
+    "avg_transaction_amount": 15.6,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "clothing",
+      "gas_station",
+      "grocery"
+    ],
+    "country": "GB",
+    "account_age_days": 672
+  },
+  {
+    "customer_id": "CUST_5944C128",
+    "avg_transaction_amount": 8.76,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "pharmacy",
+      "electronics"
+    ],
+    "country": "GB",
+    "account_age_days": 884
+  },
+  {
+    "customer_id": "CUST_E4657962",
+    "avg_transaction_amount": 80.66,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "travel",
+      "electronics",
+      "clothing"
+    ],
+    "country": "FR",
+    "account_age_days": 1013
+  },
+  {
+    "customer_id": "CUST_CC62DA5D",
+    "avg_transaction_amount": 29.29,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "clothing",
+      "gift_cards"
+    ],
+    "country": "GB",
+    "account_age_days": 1551
+  },
+  {
+    "customer_id": "CUST_F1AFF1AF",
+    "avg_transaction_amount": 15.26,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "utilities",
+      "entertainment",
+      "gift_cards"
+    ],
+    "country": "CN",
+    "account_age_days": 1148
+  },
+  {
+    "customer_id": "CUST_171EA1A0",
+    "avg_transaction_amount": 45.53,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "travel",
+      "pharmacy"
+    ],
+    "country": "GB",
+    "account_age_days": 1565
+  },
+  {
+    "customer_id": "CUST_97BD59A8",
+    "avg_transaction_amount": 79.53,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "clothing",
+      "grocery",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 236
+  },
+  {
+    "customer_id": "CUST_702A08AC",
+    "avg_transaction_amount": 49.4,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "clothing",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 308
+  },
+  {
+    "customer_id": "CUST_AAA098E3",
+    "avg_transaction_amount": 14.35,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "travel",
+      "pharmacy",
+      "restaurant"
+    ],
+    "country": "CN",
+    "account_age_days": 279
+  },
+  {
+    "customer_id": "CUST_1F02C668",
+    "avg_transaction_amount": 66.32,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "entertainment",
+      "cryptocurrency",
+      "grocery"
+    ],
+    "country": "DE",
+    "account_age_days": 927
+  },
+  {
+    "customer_id": "CUST_E51FCD37",
+    "avg_transaction_amount": 93.1,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "gift_cards",
+      "grocery"
+    ],
+    "country": "NG",
+    "account_age_days": 62
+  },
+  {
+    "customer_id": "CUST_BCF89528",
+    "avg_transaction_amount": 16.52,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "clothing",
+      "grocery",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 303
+  },
+  {
+    "customer_id": "CUST_3E61047D",
+    "avg_transaction_amount": 35.41,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "grocery",
+      "pharmacy",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 980
+  },
+  {
+    "customer_id": "CUST_F80060AD",
+    "avg_transaction_amount": 99.42,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "gift_cards",
+      "cryptocurrency"
+    ],
+    "country": "GB",
+    "account_age_days": 432
+  },
+  {
+    "customer_id": "CUST_19E27D9A",
+    "avg_transaction_amount": 12.11,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "grocery",
+      "restaurant",
+      "gas_station"
+    ],
+    "country": "CA",
+    "account_age_days": 733
+  },
+  {
+    "customer_id": "CUST_25403A28",
+    "avg_transaction_amount": 61.02,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "gas_station",
+      "restaurant"
+    ],
+    "country": "DE",
+    "account_age_days": 1328
+  },
+  {
+    "customer_id": "CUST_E96499E8",
+    "avg_transaction_amount": 48.52,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "travel",
+      "cryptocurrency",
+      "electronics"
+    ],
+    "country": "GB",
+    "account_age_days": 527
+  },
+  {
+    "customer_id": "CUST_0749381D",
+    "avg_transaction_amount": 73.97,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "cryptocurrency",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 1745
+  },
+  {
+    "customer_id": "CUST_C53842EF",
+    "avg_transaction_amount": 42.47,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "entertainment",
+      "cryptocurrency"
+    ],
+    "country": "CA",
+    "account_age_days": 97
+  },
+  {
+    "customer_id": "CUST_B7D0E21F",
+    "avg_transaction_amount": 91.65,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "electronics",
+      "restaurant",
+      "entertainment"
+    ],
+    "country": "FR",
+    "account_age_days": 917
+  },
+  {
+    "customer_id": "CUST_9A52F3BF",
+    "avg_transaction_amount": 14.14,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "travel",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 628
+  },
+  {
+    "customer_id": "CUST_51E688E4",
+    "avg_transaction_amount": 40.93,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "grocery",
+      "gas_station",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1671
+  },
+  {
+    "customer_id": "CUST_16340AF4",
+    "avg_transaction_amount": 23.17,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "gas_station",
+      "entertainment"
+    ],
+    "country": "FR",
+    "account_age_days": 261
+  },
+  {
+    "customer_id": "CUST_74DA6323",
+    "avg_transaction_amount": 155.57,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "restaurant",
+      "electronics",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1163
+  },
+  {
+    "customer_id": "CUST_8DB523EA",
+    "avg_transaction_amount": 26.29,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "travel",
+      "utilities"
+    ],
+    "country": "JP",
+    "account_age_days": 1263
+  },
+  {
+    "customer_id": "CUST_4FCC49ED",
+    "avg_transaction_amount": 81.74,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "gas_station",
+      "pharmacy"
+    ],
+    "country": "NG",
+    "account_age_days": 1404
+  },
+  {
+    "customer_id": "CUST_7101A646",
+    "avg_transaction_amount": 11.79,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "clothing",
+      "grocery",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1412
+  },
+  {
+    "customer_id": "CUST_96F932A0",
+    "avg_transaction_amount": 29.32,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "utilities",
+      "clothing",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 298
+  },
+  {
+    "customer_id": "CUST_2706CEBF",
+    "avg_transaction_amount": 13.01,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "gift_cards",
+      "cryptocurrency",
+      "restaurant"
+    ],
+    "country": "GB",
+    "account_age_days": 647
+  },
+  {
+    "customer_id": "CUST_E73E566A",
+    "avg_transaction_amount": 63.2,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "utilities",
+      "entertainment"
+    ],
+    "country": "GB",
+    "account_age_days": 261
+  },
+  {
+    "customer_id": "CUST_3EC8A3BE",
+    "avg_transaction_amount": 97.41,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "gas_station",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1179
+  },
+  {
+    "customer_id": "CUST_C3855D8D",
+    "avg_transaction_amount": 19.62,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "utilities",
+      "cryptocurrency"
+    ],
+    "country": "BR",
+    "account_age_days": 1042
+  },
+  {
+    "customer_id": "CUST_D0F61810",
+    "avg_transaction_amount": 36.66,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "electronics",
+      "restaurant"
+    ],
+    "country": "CA",
+    "account_age_days": 84
+  },
+  {
+    "customer_id": "CUST_1BB35630",
+    "avg_transaction_amount": 67.57,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "restaurant",
+      "grocery"
+    ],
+    "country": "JP",
+    "account_age_days": 52
+  },
+  {
+    "customer_id": "CUST_5D115DAE",
+    "avg_transaction_amount": 66.8,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "gift_cards",
+      "grocery",
+      "travel"
+    ],
+    "country": "BR",
+    "account_age_days": 269
+  },
+  {
+    "customer_id": "CUST_09C700D5",
+    "avg_transaction_amount": 105.38,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "utilities",
+      "gift_cards"
+    ],
+    "country": "GB",
+    "account_age_days": 857
+  },
+  {
+    "customer_id": "CUST_DD327698",
+    "avg_transaction_amount": 66.09,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "pharmacy",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 981
+  },
+  {
+    "customer_id": "CUST_0DC080FC",
+    "avg_transaction_amount": 7.31,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "restaurant",
+      "gift_cards"
+    ],
+    "country": "GB",
+    "account_age_days": 1646
+  },
+  {
+    "customer_id": "CUST_D85E9277",
+    "avg_transaction_amount": 96.24,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "electronics",
+      "travel",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 762
+  },
+  {
+    "customer_id": "CUST_DC4AE615",
+    "avg_transaction_amount": 48.88,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "restaurant",
+      "cryptocurrency"
+    ],
+    "country": "JP",
+    "account_age_days": 348
+  },
+  {
+    "customer_id": "CUST_36D98BFB",
+    "avg_transaction_amount": 2.66,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "restaurant",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 299
+  },
+  {
+    "customer_id": "CUST_B88DB3A3",
+    "avg_transaction_amount": 34.83,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "travel",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1145
+  },
+  {
+    "customer_id": "CUST_4BFC0748",
+    "avg_transaction_amount": 121.56,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "electronics",
+      "gas_station",
+      "grocery"
+    ],
+    "country": "NG",
+    "account_age_days": 595
+  },
+  {
+    "customer_id": "CUST_BABD4AC0",
+    "avg_transaction_amount": 14.89,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "gas_station",
+      "cryptocurrency"
+    ],
+    "country": "GB",
+    "account_age_days": 749
+  },
+  {
+    "customer_id": "CUST_C45B28D1",
+    "avg_transaction_amount": 202.76,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "travel",
+      "entertainment"
+    ],
+    "country": "DE",
+    "account_age_days": 633
+  },
+  {
+    "customer_id": "CUST_78E21D2D",
+    "avg_transaction_amount": 53.87,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "gift_cards",
+      "gas_station",
+      "electronics"
+    ],
+    "country": "GB",
+    "account_age_days": 927
+  },
+  {
+    "customer_id": "CUST_78F6C691",
+    "avg_transaction_amount": 23.55,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "pharmacy",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 460
+  },
+  {
+    "customer_id": "CUST_D81580FB",
+    "avg_transaction_amount": 53.4,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "electronics",
+      "gift_cards",
+      "grocery"
+    ],
+    "country": "CA",
+    "account_age_days": 1426
+  },
+  {
+    "customer_id": "CUST_1A395C4F",
+    "avg_transaction_amount": 31.1,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "electronics",
+      "cryptocurrency",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 479
+  },
+  {
+    "customer_id": "CUST_AF0F2B82",
+    "avg_transaction_amount": 74.06,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "gift_cards",
+      "clothing",
+      "electronics"
+    ],
+    "country": "GB",
+    "account_age_days": 438
+  },
+  {
+    "customer_id": "CUST_E60A3ACE",
+    "avg_transaction_amount": 90.02,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "electronics",
+      "restaurant",
+      "utilities"
+    ],
+    "country": "DE",
+    "account_age_days": 663
+  },
+  {
+    "customer_id": "CUST_408D99E8",
+    "avg_transaction_amount": 86.62,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "pharmacy",
+      "grocery",
+      "restaurant"
+    ],
+    "country": "BR",
+    "account_age_days": 1604
+  },
+  {
+    "customer_id": "CUST_B028335C",
+    "avg_transaction_amount": 187.15,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "restaurant",
+      "gas_station"
+    ],
+    "country": "AU",
+    "account_age_days": 1304
+  },
+  {
+    "customer_id": "CUST_60CD128F",
+    "avg_transaction_amount": 76.23,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "pharmacy",
+      "gas_station",
+      "utilities"
+    ],
+    "country": "NG",
+    "account_age_days": 1217
+  },
+  {
+    "customer_id": "CUST_A13E9108",
+    "avg_transaction_amount": 72.72,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "gift_cards",
+      "entertainment",
+      "pharmacy"
+    ],
+    "country": "GB",
+    "account_age_days": 801
+  },
+  {
+    "customer_id": "CUST_D2AE0C5A",
+    "avg_transaction_amount": 98.55,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "gas_station",
+      "utilities",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1760
+  },
+  {
+    "customer_id": "CUST_40CB790A",
+    "avg_transaction_amount": 86.79,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "electronics",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 404
+  },
+  {
+    "customer_id": "CUST_74429B3C",
+    "avg_transaction_amount": 11.26,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "cryptocurrency",
+      "travel",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 1463
+  },
+  {
+    "customer_id": "CUST_97710476",
+    "avg_transaction_amount": 32.52,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "gas_station",
+      "gift_cards",
+      "restaurant"
+    ],
+    "country": "FR",
+    "account_age_days": 883
+  },
+  {
+    "customer_id": "CUST_F588C67A",
+    "avg_transaction_amount": 43.34,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "utilities",
+      "cryptocurrency"
+    ],
+    "country": "AU",
+    "account_age_days": 1768
+  },
+  {
+    "customer_id": "CUST_6CC4D159",
+    "avg_transaction_amount": 82.6,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "restaurant",
+      "entertainment",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 523
+  },
+  {
+    "customer_id": "CUST_C784AAC6",
+    "avg_transaction_amount": 59.66,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "restaurant",
+      "pharmacy",
+      "electronics"
+    ],
+    "country": "CA",
+    "account_age_days": 767
+  },
+  {
+    "customer_id": "CUST_AF447D72",
+    "avg_transaction_amount": 25.44,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "grocery",
+      "entertainment",
+      "cryptocurrency"
+    ],
+    "country": "JP",
+    "account_age_days": 762
+  },
+  {
+    "customer_id": "CUST_8266BC62",
+    "avg_transaction_amount": 16.8,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "restaurant",
+      "gas_station",
+      "utilities"
+    ],
+    "country": "DE",
+    "account_age_days": 321
+  },
+  {
+    "customer_id": "CUST_496E5039",
+    "avg_transaction_amount": 30.58,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "gas_station",
+      "cryptocurrency",
+      "entertainment"
+    ],
+    "country": "CA",
+    "account_age_days": 447
+  },
+  {
+    "customer_id": "CUST_EAC2066F",
+    "avg_transaction_amount": 15.53,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "gas_station",
+      "entertainment"
+    ],
+    "country": "CA",
+    "account_age_days": 1194
+  },
+  {
+    "customer_id": "CUST_2DE66421",
+    "avg_transaction_amount": 10.9,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "electronics",
+      "travel",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 149
+  },
+  {
+    "customer_id": "CUST_D763B940",
+    "avg_transaction_amount": 102.49,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "restaurant",
+      "travel"
+    ],
+    "country": "NG",
+    "account_age_days": 508
+  },
+  {
+    "customer_id": "CUST_8CB9A6BE",
+    "avg_transaction_amount": 8.47,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "gas_station",
+      "restaurant",
+      "clothing"
+    ],
+    "country": "NG",
+    "account_age_days": 531
+  },
+  {
+    "customer_id": "CUST_19F8B9B8",
+    "avg_transaction_amount": 37.23,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "gift_cards",
+      "clothing"
+    ],
+    "country": "NG",
+    "account_age_days": 436
+  },
+  {
+    "customer_id": "CUST_D660EE1A",
+    "avg_transaction_amount": 36.27,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "clothing",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 684
+  },
+  {
+    "customer_id": "CUST_5770026B",
+    "avg_transaction_amount": 57.83,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "pharmacy",
+      "entertainment"
+    ],
+    "country": "US",
+    "account_age_days": 122
+  },
+  {
+    "customer_id": "CUST_DAF566EE",
+    "avg_transaction_amount": 109.97,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "clothing",
+      "utilities",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 1127
+  },
+  {
+    "customer_id": "CUST_95D71F65",
+    "avg_transaction_amount": 2.76,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "pharmacy",
+      "utilities"
+    ],
+    "country": "GB",
+    "account_age_days": 407
+  },
+  {
+    "customer_id": "CUST_F67418B8",
+    "avg_transaction_amount": 13.99,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "entertainment",
+      "travel",
+      "grocery"
+    ],
+    "country": "CN",
+    "account_age_days": 175
+  },
+  {
+    "customer_id": "CUST_5183ED8D",
+    "avg_transaction_amount": 105.55,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "pharmacy",
+      "travel",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 103
+  },
+  {
+    "customer_id": "CUST_DE28DA30",
+    "avg_transaction_amount": 32.97,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "gift_cards",
+      "clothing",
+      "cryptocurrency"
+    ],
+    "country": "FR",
+    "account_age_days": 151
+  },
+  {
+    "customer_id": "CUST_AF787A08",
+    "avg_transaction_amount": 13.63,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "electronics",
+      "grocery"
+    ],
+    "country": "AU",
+    "account_age_days": 1751
+  },
+  {
+    "customer_id": "CUST_373B5655",
+    "avg_transaction_amount": 43.6,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "travel",
+      "gas_station",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 366
+  },
+  {
+    "customer_id": "CUST_EDDFFEC1",
+    "avg_transaction_amount": 25.19,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "utilities",
+      "cryptocurrency",
+      "pharmacy"
+    ],
+    "country": "US",
+    "account_age_days": 446
+  },
+  {
+    "customer_id": "CUST_3C27A04D",
+    "avg_transaction_amount": 54.66,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "electronics",
+      "entertainment"
+    ],
+    "country": "US",
+    "account_age_days": 47
+  },
+  {
+    "customer_id": "CUST_3095764D",
+    "avg_transaction_amount": 64.91,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "electronics",
+      "entertainment"
+    ],
+    "country": "DE",
+    "account_age_days": 433
+  },
+  {
+    "customer_id": "CUST_76FA307B",
+    "avg_transaction_amount": 53.86,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "utilities",
+      "electronics",
+      "restaurant"
+    ],
+    "country": "CA",
+    "account_age_days": 915
+  },
+  {
+    "customer_id": "CUST_8742EE29",
+    "avg_transaction_amount": 1.84,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "travel",
+      "restaurant",
+      "electronics"
+    ],
+    "country": "DE",
+    "account_age_days": 1304
+  },
+  {
+    "customer_id": "CUST_ECE07E30",
+    "avg_transaction_amount": 173.04,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "restaurant",
+      "utilities",
+      "pharmacy"
+    ],
+    "country": "US",
+    "account_age_days": 250
+  },
+  {
+    "customer_id": "CUST_2A6AFC7C",
+    "avg_transaction_amount": 34.14,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "cryptocurrency",
+      "gift_cards",
+      "utilities"
+    ],
+    "country": "JP",
+    "account_age_days": 1603
+  },
+  {
+    "customer_id": "CUST_E5A80A16",
+    "avg_transaction_amount": 33.69,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "grocery",
+      "gift_cards"
+    ],
+    "country": "GB",
+    "account_age_days": 713
+  },
+  {
+    "customer_id": "CUST_2FD04D01",
+    "avg_transaction_amount": 126.51,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "clothing",
+      "utilities",
+      "gas_station"
+    ],
+    "country": "DE",
+    "account_age_days": 125
+  },
+  {
+    "customer_id": "CUST_8E3A4F1A",
+    "avg_transaction_amount": 65.6,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "electronics",
+      "grocery",
+      "pharmacy"
+    ],
+    "country": "GB",
+    "account_age_days": 1370
+  },
+  {
+    "customer_id": "CUST_1519BAC9",
+    "avg_transaction_amount": 27.34,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "gas_station",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 1475
+  },
+  {
+    "customer_id": "CUST_0B97CE4C",
+    "avg_transaction_amount": 526.0,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "electronics",
+      "clothing",
+      "cryptocurrency"
+    ],
+    "country": "CA",
+    "account_age_days": 299
+  },
+  {
+    "customer_id": "CUST_9F826BFF",
+    "avg_transaction_amount": 11.76,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "clothing",
+      "cryptocurrency"
+    ],
+    "country": "CN",
+    "account_age_days": 1099
+  },
+  {
+    "customer_id": "CUST_BF4AFB41",
+    "avg_transaction_amount": 41.85,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "clothing",
+      "gift_cards",
+      "cryptocurrency"
+    ],
+    "country": "JP",
+    "account_age_days": 388
+  },
+  {
+    "customer_id": "CUST_AF079823",
+    "avg_transaction_amount": 59.58,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "cryptocurrency",
+      "electronics",
+      "gift_cards"
+    ],
+    "country": "FR",
+    "account_age_days": 655
+  },
+  {
+    "customer_id": "CUST_41C273A6",
+    "avg_transaction_amount": 110.11,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "travel",
+      "grocery",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1408
+  },
+  {
+    "customer_id": "CUST_3AC885BB",
+    "avg_transaction_amount": 21.23,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "pharmacy",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 565
+  },
+  {
+    "customer_id": "CUST_2A93B806",
+    "avg_transaction_amount": 13.33,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "clothing",
+      "restaurant",
+      "cryptocurrency"
+    ],
+    "country": "CN",
+    "account_age_days": 1260
+  },
+  {
+    "customer_id": "CUST_91453CDD",
+    "avg_transaction_amount": 100.03,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "pharmacy",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 1752
+  },
+  {
+    "customer_id": "CUST_6131D207",
+    "avg_transaction_amount": 34.13,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "electronics",
+      "cryptocurrency"
+    ],
+    "country": "CA",
+    "account_age_days": 951
+  },
+  {
+    "customer_id": "CUST_AC8CDCCE",
+    "avg_transaction_amount": 9.05,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "travel",
+      "grocery"
+    ],
+    "country": "FR",
+    "account_age_days": 1101
+  },
+  {
+    "customer_id": "CUST_CEC0D924",
+    "avg_transaction_amount": 5.85,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "grocery",
+      "gas_station",
+      "cryptocurrency"
+    ],
+    "country": "AU",
+    "account_age_days": 1713
+  },
+  {
+    "customer_id": "CUST_85D1E604",
+    "avg_transaction_amount": 256.4,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "gift_cards",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 1009
+  },
+  {
+    "customer_id": "CUST_2ACE8C63",
+    "avg_transaction_amount": 68.15,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "travel",
+      "entertainment",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 237
+  },
+  {
+    "customer_id": "CUST_1F2CD497",
+    "avg_transaction_amount": 299.72,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "gas_station",
+      "pharmacy"
+    ],
+    "country": "US",
+    "account_age_days": 1051
+  },
+  {
+    "customer_id": "CUST_F92E5729",
+    "avg_transaction_amount": 11.44,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "pharmacy",
+      "clothing",
+      "cryptocurrency"
+    ],
+    "country": "BR",
+    "account_age_days": 1350
+  },
+  {
+    "customer_id": "CUST_9FA77024",
+    "avg_transaction_amount": 12.28,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "electronics",
+      "grocery",
+      "entertainment"
+    ],
+    "country": "US",
+    "account_age_days": 355
+  },
+  {
+    "customer_id": "CUST_566CE80C",
+    "avg_transaction_amount": 6.3,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "grocery",
+      "entertainment"
+    ],
+    "country": "NG",
+    "account_age_days": 1346
+  },
+  {
+    "customer_id": "CUST_B21EFBAC",
+    "avg_transaction_amount": 31.08,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "clothing",
+      "travel",
+      "gift_cards"
+    ],
+    "country": "AU",
+    "account_age_days": 885
+  },
+  {
+    "customer_id": "CUST_3765B9DA",
+    "avg_transaction_amount": 85.38,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "electronics",
+      "grocery",
+      "cryptocurrency"
+    ],
+    "country": "GB",
+    "account_age_days": 62
+  },
+  {
+    "customer_id": "CUST_5226FCA9",
+    "avg_transaction_amount": 16.46,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "entertainment",
+      "utilities"
+    ],
+    "country": "DE",
+    "account_age_days": 1753
+  },
+  {
+    "customer_id": "CUST_624DC912",
+    "avg_transaction_amount": 21.14,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "clothing",
+      "grocery",
+      "gift_cards"
+    ],
+    "country": "NG",
+    "account_age_days": 1641
+  },
+  {
+    "customer_id": "CUST_1452102B",
+    "avg_transaction_amount": 5.7,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "clothing",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 679
+  },
+  {
+    "customer_id": "CUST_FCFDFE5A",
+    "avg_transaction_amount": 20.12,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "utilities",
+      "clothing"
+    ],
+    "country": "BR",
+    "account_age_days": 524
+  },
+  {
+    "customer_id": "CUST_5245F0CA",
+    "avg_transaction_amount": 43.0,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "entertainment",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 139
+  },
+  {
+    "customer_id": "CUST_A057C94B",
+    "avg_transaction_amount": 10.88,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "electronics",
+      "clothing",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 401
+  },
+  {
+    "customer_id": "CUST_466BDC76",
+    "avg_transaction_amount": 2.34,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "pharmacy",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 1513
+  },
+  {
+    "customer_id": "CUST_E4D8C4A9",
+    "avg_transaction_amount": 22.44,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "travel",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 387
+  },
+  {
+    "customer_id": "CUST_BE57B0D4",
+    "avg_transaction_amount": 140.82,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "travel",
+      "gas_station",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 1693
+  },
+  {
+    "customer_id": "CUST_6E06E56B",
+    "avg_transaction_amount": 31.77,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "pharmacy",
+      "entertainment",
+      "utilities"
+    ],
+    "country": "CA",
+    "account_age_days": 1602
+  },
+  {
+    "customer_id": "CUST_ECE03CAA",
+    "avg_transaction_amount": 18.7,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "pharmacy",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 341
+  },
+  {
+    "customer_id": "CUST_58225C2A",
+    "avg_transaction_amount": 9.47,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "gas_station",
+      "restaurant"
+    ],
+    "country": "DE",
+    "account_age_days": 933
+  },
+  {
+    "customer_id": "CUST_DE9FBF70",
+    "avg_transaction_amount": 63.93,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "pharmacy",
+      "utilities",
+      "electronics"
+    ],
+    "country": "CA",
+    "account_age_days": 81
+  },
+  {
+    "customer_id": "CUST_2B883B3B",
+    "avg_transaction_amount": 44.62,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "cryptocurrency",
+      "travel",
+      "restaurant"
+    ],
+    "country": "CA",
+    "account_age_days": 969
+  },
+  {
+    "customer_id": "CUST_53FC65B1",
+    "avg_transaction_amount": 42.26,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "pharmacy",
+      "electronics"
+    ],
+    "country": "CA",
+    "account_age_days": 1617
+  },
+  {
+    "customer_id": "CUST_2CD97A1A",
+    "avg_transaction_amount": 222.85,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "grocery",
+      "electronics",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 464
+  },
+  {
+    "customer_id": "CUST_15ACD84F",
+    "avg_transaction_amount": 196.3,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "pharmacy",
+      "grocery"
+    ],
+    "country": "GB",
+    "account_age_days": 1142
+  },
+  {
+    "customer_id": "CUST_EC1A484A",
+    "avg_transaction_amount": 65.39,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "utilities",
+      "gas_station"
+    ],
+    "country": "FR",
+    "account_age_days": 1649
+  },
+  {
+    "customer_id": "CUST_DD9F7A1F",
+    "avg_transaction_amount": 107.41,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "gift_cards",
+      "utilities",
+      "electronics"
+    ],
+    "country": "FR",
+    "account_age_days": 131
+  },
+  {
+    "customer_id": "CUST_273788C9",
+    "avg_transaction_amount": 25.28,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "restaurant",
+      "cryptocurrency",
+      "utilities"
+    ],
+    "country": "CA",
+    "account_age_days": 774
+  },
+  {
+    "customer_id": "CUST_EAFBC9CE",
+    "avg_transaction_amount": 10.22,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "cryptocurrency",
+      "pharmacy"
+    ],
+    "country": "US",
+    "account_age_days": 1456
+  },
+  {
+    "customer_id": "CUST_87DA905D",
+    "avg_transaction_amount": 283.83,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "cryptocurrency",
+      "pharmacy",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 157
+  },
+  {
+    "customer_id": "CUST_765C5805",
+    "avg_transaction_amount": 49.96,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "electronics",
+      "restaurant",
+      "pharmacy"
+    ],
+    "country": "CA",
+    "account_age_days": 1353
+  },
+  {
+    "customer_id": "CUST_B886266D",
+    "avg_transaction_amount": 18.4,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "pharmacy",
+      "restaurant",
+      "grocery"
+    ],
+    "country": "DE",
+    "account_age_days": 1522
+  },
+  {
+    "customer_id": "CUST_47F9F1B3",
+    "avg_transaction_amount": 45.09,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "entertainment",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 1165
+  },
+  {
+    "customer_id": "CUST_7CB1A879",
+    "avg_transaction_amount": 27.28,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "clothing",
+      "grocery",
+      "travel"
+    ],
+    "country": "GB",
+    "account_age_days": 1772
+  },
+  {
+    "customer_id": "CUST_8E14BD73",
+    "avg_transaction_amount": 38.25,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "cryptocurrency",
+      "gas_station",
+      "entertainment"
+    ],
+    "country": "GB",
+    "account_age_days": 761
+  },
+  {
+    "customer_id": "CUST_155563A0",
+    "avg_transaction_amount": 53.67,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "restaurant",
+      "utilities",
+      "pharmacy"
+    ],
+    "country": "US",
+    "account_age_days": 696
+  },
+  {
+    "customer_id": "CUST_5C6B7C35",
+    "avg_transaction_amount": 36.02,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "utilities",
+      "pharmacy",
+      "entertainment"
+    ],
+    "country": "CA",
+    "account_age_days": 983
+  },
+  {
+    "customer_id": "CUST_A1E23FF0",
+    "avg_transaction_amount": 52.28,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "travel",
+      "utilities",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 1621
+  },
+  {
+    "customer_id": "CUST_74AF9F58",
+    "avg_transaction_amount": 35.14,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "gift_cards",
+      "restaurant",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 560
+  },
+  {
+    "customer_id": "CUST_59B13F17",
+    "avg_transaction_amount": 24.46,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "pharmacy",
+      "gift_cards"
+    ],
+    "country": "DE",
+    "account_age_days": 1648
+  },
+  {
+    "customer_id": "CUST_057898E1",
+    "avg_transaction_amount": 179.56,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "travel",
+      "entertainment",
+      "cryptocurrency"
+    ],
+    "country": "BR",
+    "account_age_days": 1413
+  },
+  {
+    "customer_id": "CUST_82C44E58",
+    "avg_transaction_amount": 27.29,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "electronics",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 1533
+  },
+  {
+    "customer_id": "CUST_3B904779",
+    "avg_transaction_amount": 5.07,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "clothing",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 1510
+  },
+  {
+    "customer_id": "CUST_49CDAE4B",
+    "avg_transaction_amount": 229.25,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "travel",
+      "entertainment"
+    ],
+    "country": "AU",
+    "account_age_days": 1080
+  },
+  {
+    "customer_id": "CUST_A050BABC",
+    "avg_transaction_amount": 116.18,
+    "transaction_frequency": 22,
+    "primary_categories": [
+      "grocery",
+      "cryptocurrency",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 501
+  },
+  {
+    "customer_id": "CUST_4E103A46",
+    "avg_transaction_amount": 126.12,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "electronics",
+      "entertainment",
+      "cryptocurrency"
+    ],
+    "country": "JP",
+    "account_age_days": 1223
+  },
+  {
+    "customer_id": "CUST_7A5EE949",
+    "avg_transaction_amount": 12.1,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "cryptocurrency",
+      "clothing"
+    ],
+    "country": "AU",
+    "account_age_days": 815
+  },
+  {
+    "customer_id": "CUST_7789462B",
+    "avg_transaction_amount": 28.74,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "clothing",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1763
+  },
+  {
+    "customer_id": "CUST_11FCA8CC",
+    "avg_transaction_amount": 378.73,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "cryptocurrency",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 129
+  },
+  {
+    "customer_id": "CUST_8BBEF9C9",
+    "avg_transaction_amount": 14.57,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "travel",
+      "cryptocurrency"
+    ],
+    "country": "AU",
+    "account_age_days": 435
+  },
+  {
+    "customer_id": "CUST_6010BEAB",
+    "avg_transaction_amount": 11.55,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "gift_cards",
+      "cryptocurrency",
+      "gas_station"
+    ],
+    "country": "CA",
+    "account_age_days": 1500
+  },
+  {
+    "customer_id": "CUST_D778C4B5",
+    "avg_transaction_amount": 22.74,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "entertainment",
+      "electronics"
+    ],
+    "country": "DE",
+    "account_age_days": 1004
+  },
+  {
+    "customer_id": "CUST_39722189",
+    "avg_transaction_amount": 13.94,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "travel",
+      "gas_station"
+    ],
+    "country": "JP",
+    "account_age_days": 969
+  },
+  {
+    "customer_id": "CUST_A208AFA2",
+    "avg_transaction_amount": 20.47,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "pharmacy",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 1363
+  },
+  {
+    "customer_id": "CUST_43F06DD9",
+    "avg_transaction_amount": 40.38,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "restaurant",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 512
+  },
+  {
+    "customer_id": "CUST_BCF84E74",
+    "avg_transaction_amount": 84.21,
+    "transaction_frequency": 13,
+    "primary_categories": [
+      "entertainment",
+      "electronics"
+    ],
+    "country": "JP",
+    "account_age_days": 472
+  },
+  {
+    "customer_id": "CUST_CC0E6C7D",
+    "avg_transaction_amount": 30.42,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "entertainment",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 588
+  },
+  {
+    "customer_id": "CUST_1CF6630D",
+    "avg_transaction_amount": 245.72,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "pharmacy",
+      "gift_cards",
+      "utilities"
+    ],
+    "country": "FR",
+    "account_age_days": 114
+  },
+  {
+    "customer_id": "CUST_70571FC1",
+    "avg_transaction_amount": 25.14,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "grocery",
+      "cryptocurrency",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 762
+  },
+  {
+    "customer_id": "CUST_4CDA6D30",
+    "avg_transaction_amount": 69.26,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "clothing",
+      "pharmacy",
+      "electronics"
+    ],
+    "country": "JP",
+    "account_age_days": 442
+  },
+  {
+    "customer_id": "CUST_A7D48489",
+    "avg_transaction_amount": 83.92,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "entertainment",
+      "pharmacy",
+      "electronics"
+    ],
+    "country": "CN",
+    "account_age_days": 1132
+  },
+  {
+    "customer_id": "CUST_91B71E5B",
+    "avg_transaction_amount": 12.95,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "utilities",
+      "grocery"
+    ],
+    "country": "GB",
+    "account_age_days": 1404
+  },
+  {
+    "customer_id": "CUST_DE4082C5",
+    "avg_transaction_amount": 10.62,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "cryptocurrency",
+      "gift_cards",
+      "restaurant"
+    ],
+    "country": "FR",
+    "account_age_days": 70
+  },
+  {
+    "customer_id": "CUST_45E7195E",
+    "avg_transaction_amount": 12.87,
+    "transaction_frequency": 9,
+    "primary_categories": [
+      "restaurant",
+      "utilities",
+      "gift_cards"
+    ],
+    "country": "AU",
+    "account_age_days": 40
+  },
+  {
+    "customer_id": "CUST_DF1E1E1D",
+    "avg_transaction_amount": 13.67,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "restaurant",
+      "pharmacy",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 606
+  },
+  {
+    "customer_id": "CUST_E4163EAF",
+    "avg_transaction_amount": 43.32,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "gas_station",
+      "clothing",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 1162
+  },
+  {
+    "customer_id": "CUST_FBCA3342",
+    "avg_transaction_amount": 18.66,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "utilities",
+      "travel",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 32
+  },
+  {
+    "customer_id": "CUST_5620B05B",
+    "avg_transaction_amount": 73.24,
+    "transaction_frequency": 7,
+    "primary_categories": [
+      "gift_cards",
+      "grocery",
+      "entertainment"
+    ],
+    "country": "US",
+    "account_age_days": 1347
+  },
+  {
+    "customer_id": "CUST_68A6B5D5",
+    "avg_transaction_amount": 9.39,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "grocery",
+      "pharmacy",
+      "travel"
+    ],
+    "country": "FR",
+    "account_age_days": 1361
+  },
+  {
+    "customer_id": "CUST_78F1982B",
+    "avg_transaction_amount": 52.45,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "clothing",
+      "entertainment"
+    ],
+    "country": "CN",
+    "account_age_days": 1488
+  },
+  {
+    "customer_id": "CUST_891D5881",
+    "avg_transaction_amount": 38.01,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "utilities",
+      "clothing",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 1794
+  },
+  {
+    "customer_id": "CUST_76EDE60D",
+    "avg_transaction_amount": 66.21,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "travel",
+      "utilities",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 1275
+  },
+  {
+    "customer_id": "CUST_7C0DB88E",
+    "avg_transaction_amount": 230.7,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "travel",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 197
+  },
+  {
+    "customer_id": "CUST_FF6B5F1E",
+    "avg_transaction_amount": 39.93,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "gas_station",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1163
+  },
+  {
+    "customer_id": "CUST_EDE4C1E1",
+    "avg_transaction_amount": 43.07,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "travel",
+      "cryptocurrency",
+      "electronics"
+    ],
+    "country": "CN",
+    "account_age_days": 1454
+  },
+  {
+    "customer_id": "CUST_25CEB72C",
+    "avg_transaction_amount": 22.29,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "restaurant",
+      "electronics",
+      "entertainment"
+    ],
+    "country": "GB",
+    "account_age_days": 1515
+  },
+  {
+    "customer_id": "CUST_11DE6C20",
+    "avg_transaction_amount": 70.12,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "electronics",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1779
+  },
+  {
+    "customer_id": "CUST_1DEFF8E9",
+    "avg_transaction_amount": 256.09,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "cryptocurrency",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 87
+  },
+  {
+    "customer_id": "CUST_E9F89FBC",
+    "avg_transaction_amount": 193.12,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "cryptocurrency",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 727
+  },
+  {
+    "customer_id": "CUST_77A0A74E",
+    "avg_transaction_amount": 40.76,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "travel",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 1286
+  },
+  {
+    "customer_id": "CUST_574CBB84",
+    "avg_transaction_amount": 12.74,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "pharmacy",
+      "cryptocurrency",
+      "utilities"
+    ],
+    "country": "AU",
+    "account_age_days": 1280
+  },
+  {
+    "customer_id": "CUST_E6251618",
+    "avg_transaction_amount": 50.39,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "entertainment",
+      "grocery"
+    ],
+    "country": "DE",
+    "account_age_days": 1330
+  },
+  {
+    "customer_id": "CUST_913D3B6A",
+    "avg_transaction_amount": 31.03,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "entertainment",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 576
+  },
+  {
+    "customer_id": "CUST_B9098256",
+    "avg_transaction_amount": 50.33,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "electronics",
+      "utilities"
+    ],
+    "country": "DE",
+    "account_age_days": 1448
+  },
+  {
+    "customer_id": "CUST_6FADC5A9",
+    "avg_transaction_amount": 134.93,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "utilities",
+      "grocery",
+      "cryptocurrency"
+    ],
+    "country": "GB",
+    "account_age_days": 1633
+  },
+  {
+    "customer_id": "CUST_7CF76FDD",
+    "avg_transaction_amount": 74.47,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "cryptocurrency",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 140
+  },
+  {
+    "customer_id": "CUST_6433E5D3",
+    "avg_transaction_amount": 37.57,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "gas_station",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 1036
+  },
+  {
+    "customer_id": "CUST_7C67BCE6",
+    "avg_transaction_amount": 37.71,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "utilities",
+      "cryptocurrency",
+      "travel"
+    ],
+    "country": "BR",
+    "account_age_days": 969
+  },
+  {
+    "customer_id": "CUST_14673534",
+    "avg_transaction_amount": 65.8,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "restaurant",
+      "pharmacy"
+    ],
+    "country": "US",
+    "account_age_days": 371
+  },
+  {
+    "customer_id": "CUST_FC2EF50E",
+    "avg_transaction_amount": 55.91,
+    "transaction_frequency": 23,
+    "primary_categories": [
+      "electronics",
+      "utilities"
+    ],
+    "country": "JP",
+    "account_age_days": 353
+  },
+  {
+    "customer_id": "CUST_FCC2E54E",
+    "avg_transaction_amount": 7.88,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "cryptocurrency",
+      "grocery",
+      "pharmacy"
+    ],
+    "country": "BR",
+    "account_age_days": 1051
+  },
+  {
+    "customer_id": "CUST_52D449C8",
+    "avg_transaction_amount": 73.81,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "gas_station",
+      "electronics",
+      "utilities"
+    ],
+    "country": "GB",
+    "account_age_days": 435
+  },
+  {
+    "customer_id": "CUST_616750AB",
+    "avg_transaction_amount": 53.9,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "grocery",
+      "utilities",
+      "entertainment"
+    ],
+    "country": "GB",
+    "account_age_days": 1189
+  },
+  {
+    "customer_id": "CUST_39A88DE8",
+    "avg_transaction_amount": 8.83,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "cryptocurrency",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 1613
+  },
+  {
+    "customer_id": "CUST_E0968614",
+    "avg_transaction_amount": 35.03,
+    "transaction_frequency": 29,
+    "primary_categories": [
+      "pharmacy",
+      "grocery"
+    ],
+    "country": "JP",
+    "account_age_days": 834
+  },
+  {
+    "customer_id": "CUST_690DFDF6",
+    "avg_transaction_amount": 56.85,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "gift_cards",
+      "clothing"
+    ],
+    "country": "AU",
+    "account_age_days": 876
+  },
+  {
+    "customer_id": "CUST_EA6849DD",
+    "avg_transaction_amount": 178.02,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "pharmacy",
+      "travel",
+      "utilities"
+    ],
+    "country": "CA",
+    "account_age_days": 489
+  },
+  {
+    "customer_id": "CUST_E852BACB",
+    "avg_transaction_amount": 4.79,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "pharmacy",
+      "utilities",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 1502
+  },
+  {
+    "customer_id": "CUST_8CD83A2A",
+    "avg_transaction_amount": 28.02,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "gift_cards",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 293
+  },
+  {
+    "customer_id": "CUST_02581EFF",
+    "avg_transaction_amount": 47.15,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "restaurant",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 1519
+  },
+  {
+    "customer_id": "CUST_9E64878C",
+    "avg_transaction_amount": 50.41,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "pharmacy",
+      "gas_station",
+      "grocery"
+    ],
+    "country": "GB",
+    "account_age_days": 1532
+  },
+  {
+    "customer_id": "CUST_266587FB",
+    "avg_transaction_amount": 20.26,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "electronics",
+      "restaurant",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 60
+  },
+  {
+    "customer_id": "CUST_C1DCB678",
+    "avg_transaction_amount": 27.33,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "gas_station",
+      "cryptocurrency"
+    ],
+    "country": "AU",
+    "account_age_days": 1190
+  },
+  {
+    "customer_id": "CUST_DB14CC5B",
+    "avg_transaction_amount": 135.75,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "gas_station",
+      "travel",
+      "entertainment"
+    ],
+    "country": "AU",
+    "account_age_days": 616
+  },
+  {
+    "customer_id": "CUST_E156565C",
+    "avg_transaction_amount": 5.04,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "restaurant",
+      "entertainment"
+    ],
+    "country": "GB",
+    "account_age_days": 860
+  },
+  {
+    "customer_id": "CUST_77F824CB",
+    "avg_transaction_amount": 77.58,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "utilities",
+      "restaurant",
+      "travel"
+    ],
+    "country": "US",
+    "account_age_days": 1432
+  },
+  {
+    "customer_id": "CUST_F1C3EE6F",
+    "avg_transaction_amount": 38.16,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "clothing",
+      "electronics"
+    ],
+    "country": "GB",
+    "account_age_days": 660
+  },
+  {
+    "customer_id": "CUST_DF997468",
+    "avg_transaction_amount": 48.31,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "grocery",
+      "gift_cards",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 182
+  },
+  {
+    "customer_id": "CUST_D1D7A927",
+    "avg_transaction_amount": 16.35,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "cryptocurrency",
+      "clothing"
+    ],
+    "country": "GB",
+    "account_age_days": 172
+  },
+  {
+    "customer_id": "CUST_F1BBD369",
+    "avg_transaction_amount": 12.68,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "cryptocurrency",
+      "restaurant"
+    ],
+    "country": "DE",
+    "account_age_days": 1654
+  },
+  {
+    "customer_id": "CUST_B681DBF0",
+    "avg_transaction_amount": 42.05,
+    "transaction_frequency": 16,
+    "primary_categories": [
+      "gift_cards",
+      "entertainment"
+    ],
+    "country": "JP",
+    "account_age_days": 863
+  },
+  {
+    "customer_id": "CUST_6194D6F9",
+    "avg_transaction_amount": 9.32,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "utilities",
+      "travel",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 49
+  },
+  {
+    "customer_id": "CUST_3F6DC252",
+    "avg_transaction_amount": 37.4,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "restaurant",
+      "pharmacy"
+    ],
+    "country": "AU",
+    "account_age_days": 1327
+  },
+  {
+    "customer_id": "CUST_96DCA47A",
+    "avg_transaction_amount": 8.5,
+    "transaction_frequency": 20,
+    "primary_categories": [
+      "pharmacy",
+      "entertainment",
+      "electronics"
+    ],
+    "country": "GB",
+    "account_age_days": 1617
+  },
+  {
+    "customer_id": "CUST_15EC77BC",
+    "avg_transaction_amount": 3.54,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "travel",
+      "restaurant",
+      "electronics"
+    ],
+    "country": "DE",
+    "account_age_days": 217
+  },
+  {
+    "customer_id": "CUST_423851A3",
+    "avg_transaction_amount": 34.09,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "cryptocurrency",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 1489
+  },
+  {
+    "customer_id": "CUST_4DF8066D",
+    "avg_transaction_amount": 38.55,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "cryptocurrency",
+      "utilities",
+      "restaurant"
+    ],
+    "country": "AU",
+    "account_age_days": 1578
+  },
+  {
+    "customer_id": "CUST_A559D351",
+    "avg_transaction_amount": 39.7,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "gift_cards",
+      "restaurant"
+    ],
+    "country": "CN",
+    "account_age_days": 242
+  },
+  {
+    "customer_id": "CUST_CFCF8193",
+    "avg_transaction_amount": 35.0,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "cryptocurrency",
+      "clothing"
+    ],
+    "country": "BR",
+    "account_age_days": 1759
+  },
+  {
+    "customer_id": "CUST_D44ADFA8",
+    "avg_transaction_amount": 60.71,
+    "transaction_frequency": 30,
+    "primary_categories": [
+      "clothing",
+      "restaurant"
+    ],
+    "country": "FR",
+    "account_age_days": 1787
+  },
+  {
+    "customer_id": "CUST_74454711",
+    "avg_transaction_amount": 14.95,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "electronics",
+      "gift_cards",
+      "grocery"
+    ],
+    "country": "FR",
+    "account_age_days": 936
+  },
+  {
+    "customer_id": "CUST_27F0C1A6",
+    "avg_transaction_amount": 5.92,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "gas_station",
+      "cryptocurrency",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 664
+  },
+  {
+    "customer_id": "CUST_BC74103E",
+    "avg_transaction_amount": 42.73,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "utilities",
+      "travel",
+      "restaurant"
+    ],
+    "country": "CA",
+    "account_age_days": 308
+  },
+  {
+    "customer_id": "CUST_2441E9D2",
+    "avg_transaction_amount": 50.3,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "entertainment",
+      "utilities",
+      "grocery"
+    ],
+    "country": "NG",
+    "account_age_days": 1166
+  },
+  {
+    "customer_id": "CUST_8C92BFB0",
+    "avg_transaction_amount": 7.83,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "grocery",
+      "gas_station",
+      "cryptocurrency"
+    ],
+    "country": "JP",
+    "account_age_days": 133
+  },
+  {
+    "customer_id": "CUST_EB533973",
+    "avg_transaction_amount": 24.52,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "entertainment",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 458
+  },
+  {
+    "customer_id": "CUST_B9FBB104",
+    "avg_transaction_amount": 71.79,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "restaurant",
+      "cryptocurrency"
+    ],
+    "country": "US",
+    "account_age_days": 55
+  },
+  {
+    "customer_id": "CUST_714F9FFA",
+    "avg_transaction_amount": 5.4,
+    "transaction_frequency": 28,
+    "primary_categories": [
+      "restaurant",
+      "travel",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 1674
+  },
+  {
+    "customer_id": "CUST_7DAD02EE",
+    "avg_transaction_amount": 27.14,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "entertainment",
+      "pharmacy"
+    ],
+    "country": "NG",
+    "account_age_days": 1155
+  },
+  {
+    "customer_id": "CUST_BE094CA6",
+    "avg_transaction_amount": 102.24,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "gift_cards",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 310
+  },
+  {
+    "customer_id": "CUST_5CD90A40",
+    "avg_transaction_amount": 20.42,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "entertainment",
+      "utilities",
+      "clothing"
+    ],
+    "country": "CA",
+    "account_age_days": 1717
+  },
+  {
+    "customer_id": "CUST_A601E5E4",
+    "avg_transaction_amount": 43.47,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "gift_cards",
+      "travel",
+      "electronics"
+    ],
+    "country": "GB",
+    "account_age_days": 62
+  },
+  {
+    "customer_id": "CUST_CB6B593E",
+    "avg_transaction_amount": 17.94,
+    "transaction_frequency": 15,
+    "primary_categories": [
+      "travel",
+      "cryptocurrency"
+    ],
+    "country": "JP",
+    "account_age_days": 767
+  },
+  {
+    "customer_id": "CUST_AF83DD5B",
+    "avg_transaction_amount": 79.41,
+    "transaction_frequency": 14,
+    "primary_categories": [
+      "travel",
+      "utilities"
+    ],
+    "country": "FR",
+    "account_age_days": 1208
+  },
+  {
+    "customer_id": "CUST_542E5F84",
+    "avg_transaction_amount": 56.88,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "electronics",
+      "grocery",
+      "entertainment"
+    ],
+    "country": "BR",
+    "account_age_days": 1611
+  },
+  {
+    "customer_id": "CUST_EF7BCD38",
+    "avg_transaction_amount": 64.76,
+    "transaction_frequency": 18,
+    "primary_categories": [
+      "travel",
+      "cryptocurrency",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 1238
+  },
+  {
+    "customer_id": "CUST_04C9631A",
+    "avg_transaction_amount": 7.36,
+    "transaction_frequency": 12,
+    "primary_categories": [
+      "restaurant",
+      "utilities"
+    ],
+    "country": "AU",
+    "account_age_days": 952
+  },
+  {
+    "customer_id": "CUST_D2F1FCBC",
+    "avg_transaction_amount": 117.69,
+    "transaction_frequency": 24,
+    "primary_categories": [
+      "electronics",
+      "pharmacy",
+      "grocery"
+    ],
+    "country": "CA",
+    "account_age_days": 1225
+  },
+  {
+    "customer_id": "CUST_AB322032",
+    "avg_transaction_amount": 51.47,
+    "transaction_frequency": 10,
+    "primary_categories": [
+      "gas_station",
+      "cryptocurrency",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 739
+  },
+  {
+    "customer_id": "CUST_5563C93F",
+    "avg_transaction_amount": 74.28,
+    "transaction_frequency": 8,
+    "primary_categories": [
+      "cryptocurrency",
+      "gas_station"
+    ],
+    "country": "US",
+    "account_age_days": 894
+  },
+  {
+    "customer_id": "CUST_0696BF2F",
+    "avg_transaction_amount": 17.17,
+    "transaction_frequency": 21,
+    "primary_categories": [
+      "gift_cards",
+      "gas_station",
+      "pharmacy"
+    ],
+    "country": "DE",
+    "account_age_days": 823
+  },
+  {
+    "customer_id": "CUST_7D684479",
+    "avg_transaction_amount": 24.23,
+    "transaction_frequency": 5,
+    "primary_categories": [
+      "gas_station",
+      "electronics"
+    ],
+    "country": "US",
+    "account_age_days": 914
+  },
+  {
+    "customer_id": "CUST_F0217E5A",
+    "avg_transaction_amount": 23.96,
+    "transaction_frequency": 11,
+    "primary_categories": [
+      "gift_cards",
+      "gas_station"
+    ],
+    "country": "GB",
+    "account_age_days": 654
+  },
+  {
+    "customer_id": "CUST_C87CCEBA",
+    "avg_transaction_amount": 34.43,
+    "transaction_frequency": 25,
+    "primary_categories": [
+      "restaurant",
+      "clothing",
+      "gift_cards"
+    ],
+    "country": "US",
+    "account_age_days": 213
+  },
+  {
+    "customer_id": "CUST_C341C02C",
+    "avg_transaction_amount": 8.24,
+    "transaction_frequency": 19,
+    "primary_categories": [
+      "gift_cards",
+      "clothing"
+    ],
+    "country": "US",
+    "account_age_days": 477
+  },
+  {
+    "customer_id": "CUST_480D47D8",
+    "avg_transaction_amount": 27.13,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "restaurant",
+      "pharmacy",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 231
+  },
+  {
+    "customer_id": "CUST_D288464A",
+    "avg_transaction_amount": 35.7,
+    "transaction_frequency": 6,
+    "primary_categories": [
+      "entertainment",
+      "grocery"
+    ],
+    "country": "US",
+    "account_age_days": 509
+  },
+  {
+    "customer_id": "CUST_F54024E5",
+    "avg_transaction_amount": 132.16,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "clothing",
+      "travel",
+      "utilities"
+    ],
+    "country": "US",
+    "account_age_days": 1116
+  },
+  {
+    "customer_id": "CUST_3C67F1CA",
+    "avg_transaction_amount": 61.98,
+    "transaction_frequency": 27,
+    "primary_categories": [
+      "gift_cards",
+      "gas_station",
+      "cryptocurrency"
+    ],
+    "country": "BR",
+    "account_age_days": 665
+  },
+  {
+    "customer_id": "CUST_C9672F0A",
+    "avg_transaction_amount": 131.1,
+    "transaction_frequency": 26,
+    "primary_categories": [
+      "cryptocurrency",
+      "utilities"
+    ],
+    "country": "BR",
+    "account_age_days": 269
+  },
+  {
+    "customer_id": "CUST_5FA6492B",
+    "avg_transaction_amount": 41.74,
+    "transaction_frequency": 17,
+    "primary_categories": [
+      "pharmacy",
+      "restaurant"
+    ],
+    "country": "US",
+    "account_age_days": 160
+  }
+]
